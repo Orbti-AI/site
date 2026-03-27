@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBTI Design System — Living Styleguide</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Design System -->
+  <link rel="stylesheet" href="main.css">
+
+  <!-- GSAP (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+
+  <!-- Animations -->
+  <script src="animations/orbti-animations.js" defer></script>
+
+  <style>
+    /* Styleguide-specific layout */
+    .sg-section {
+      padding: var(--space-2xl) var(--section-px);
+      border-bottom: 1px solid var(--color-border-subtle);
+    }
+    .sg-section-inner {
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+    .sg-title {
+      font-family: var(--font-mono);
+      font-size: var(--text-label-m);
+      font-weight: var(--weight-bold);
+      letter-spacing: var(--tracking-wide);
+      text-transform: uppercase;
+      color: var(--color-coral-sunset);
+      margin-bottom: var(--space-l);
+      padding-bottom: var(--space-2xs);
+      border-bottom: 2px solid var(--color-coral-sunset);
+      display: inline-block;
+    }
+    .sg-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-m);
+      align-items: flex-start;
+      margin-bottom: var(--space-l);
+    }
+    .sg-col {
+      flex: 1;
+      min-width: 200px;
+    }
+    .sg-label {
+      font-family: var(--font-mono);
+      font-size: var(--text-label-s);
+      letter-spacing: var(--tracking-label);
+      text-transform: uppercase;
+      color: var(--color-text-faint);
+      margin-bottom: var(--space-3xs);
+    }
+    .sg-swatch {
+      width: 100%;
+      height: 64px;
+      border-radius: var(--radius-m);
+      border: 1px solid var(--color-border-subtle);
+      display: flex;
+      align-items: flex-end;
+      padding: var(--space-3xs);
+    }
+    .sg-swatch span {
+      font-family: var(--font-mono);
+      font-size: var(--text-label-s);
+      color: inherit;
+      background: rgba(0,0,0,0.5);
+      padding: 2px 6px;
+      border-radius: var(--radius-xs);
+    }
+    .sg-space-block {
+      background: var(--color-coral-bg);
+      border: 1px solid rgba(232, 112, 75, 0.2);
+      border-radius: var(--radius-xs);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: var(--text-label-s);
+      color: var(--color-coral-sunset);
+    }
+    .sg-radius-demo {
+      width: 80px;
+      height: 80px;
+      background: var(--color-surface-deep);
+      border: 1px solid var(--color-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: var(--text-label-s);
+      color: var(--color-text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="skip-to-content">Pular para o conteúdo</a>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- HEADER -->
+  <!-- ═══════════════════════════════════════════ -->
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="display-s" style="font-weight: 900; letter-spacing: -0.04em;">ORBTI</span>
+    </div>
+    <div class="nav-links">
+      <a href="#colors" class="nav-link">Cores</a>
+      <a href="#typography" class="nav-link">Tipografia</a>
+      <a href="#spacing" class="nav-link">Espaçamento</a>
+      <a href="#components" class="nav-link">Componentes</a>
+      <a href="#animations" class="nav-link">Animações</a>
+    </div>
+    <div class="nav-actions">
+      <a href="#" class="btn btn-primary btn-m">Design System v1.0</a>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero section-gradient">
+      <div class="hero-glow"></div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="section-label" data-text-reveal="scramble">DESIGN SYSTEM</span>
+          <h1 class="hero-headline" data-text-reveal="words">O sistema visual que dá forma à ORBTI.</h1>
+          <p class="hero-subtitle">Tokens, componentes, animações e guidelines unificados. Dark-first, warm always.</p>
+          <div class="hero-actions">
+            <a href="#colors" class="btn btn-primary btn-l">Explorar</a>
+            <a href="#" class="btn btn-secondary btn-l">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ COLORS ═══ -->
+    <section id="colors" class="sg-section">
+      <div class="sg-section-inner">
+        <div class="sg-title">01 — Cores</div>
+
+        <h3 class="display-m mb-m">Paleta Primária</h3>
+        <div class="sg-row">
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #E8704B; color: #FDF5F1;"><span>#E8704B Coral Sunset</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #B85C3A; color: #FDF5F1;"><span>#B85C3A Terracotta</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #D47A56; color: #FDF5F1;"><span>#D47A56 Terracotta Light</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #F08B63; color: #1E0505;"><span>#F08B63 Coral Light</span></div>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Dark Theme (Default)</h3>
+        <div class="sg-row">
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #1E0505; color: #FDF5F1;"><span>#1E0505 BG</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #2A0A0A; color: #FDF5F1;"><span>#2A0A0A Surface</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #350F0F; color: #FDF5F1;"><span>#350F0F Deep</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #4A0E0E; color: #FDF5F1;"><span>#4A0E0E Ink</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #6B1818; color: #FDF5F1;"><span>#6B1818 Ink Soft</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #8B3A3A; color: #FDF5F1;"><span>#8B3A3A Muted</span></div>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Light Theme</h3>
+        <div class="sg-row">
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #FDF5F1; color: #1E0505;"><span>#FDF5F1 BG Light</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #F5EDE6; color: #1E0505;"><span>#F5EDE6 Warm</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #EDE4DC; color: #1E0505;"><span>#EDE4DC Surface</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #E5DAD0; color: #1E0505;"><span>#E5DAD0 Deep</span></div>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Semânticas</h3>
+        <div class="sg-row">
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #4A7A5B; color: #FDF5F1;"><span>#4A7A5B Success</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #C04040; color: #FDF5F1;"><span>#C04040 Error</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #C08840; color: #FDF5F1;"><span>#C08840 Warning</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: #5B7A9E; color: #FDF5F1;"><span>#5B7A9E Info</span></div>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Gradientes</h3>
+        <div class="sg-row">
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: linear-gradient(135deg, #1E0505 0%, #350F0F 40%, #4A0E0E 100%); color: #FDF5F1;"><span>Hero</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: linear-gradient(135deg, #E8704B 0%, #B85C3A 100%); color: #FDF5F1;"><span>Accent</span></div>
+          </div>
+          <div class="sg-col">
+            <div class="sg-swatch" style="background: radial-gradient(circle, rgba(232, 112, 75, 0.30) 0%, transparent 70%); border: 1px solid rgba(232,112,75,0.15); color: #FDF5F1;"><span>Glow</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ TYPOGRAPHY ═══ -->
+    <section id="typography" class="sg-section">
+      <div class="sg-section-inner">
+        <div class="sg-title">02 — Tipografia</div>
+
+        <h3 class="display-m mb-m">Famílias</h3>
+        <div class="sg-row">
+          <div class="sg-col">
+            <p class="body-s text-muted">Sans — Inter</p>
+            <p style="font-family: var(--font-sans); font-size: 2rem; font-weight: 900;">ORBTI Framework</p>
+            <p style="font-family: var(--font-sans); font-size: 2rem; font-weight: 300;">A inteligência que faltava.</p>
+          </div>
+          <div class="sg-col">
+            <p class="body-s text-muted">Mono — JetBrains Mono</p>
+            <p style="font-family: var(--font-mono); font-size: 2rem; font-weight: 700;">AI-NATIVE</p>
+            <p style="font-family: var(--font-mono); font-size: 1rem;">npx orbti-framework init</p>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Escala Display</h3>
+        <div class="flex flex-col gap-s">
+          <div>
+            <span class="label-s text-faint">display-xxl</span>
+            <p class="display-xxl">Pare de adivinhar.</p>
+          </div>
+          <div>
+            <span class="label-s text-faint">display-xl</span>
+            <p class="display-xl">Pare de adivinhar.</p>
+          </div>
+          <div>
+            <span class="label-s text-faint">display-l</span>
+            <p class="display-l">Pare de adivinhar.</p>
+          </div>
+          <div>
+            <span class="label-s text-faint">display-m</span>
+            <p class="display-m">Pare de adivinhar.</p>
+          </div>
+          <div>
+            <span class="label-s text-faint">display-s</span>
+            <p class="display-s">Pare de adivinhar.</p>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Escala Body</h3>
+        <div class="flex flex-col gap-s">
+          <div><span class="label-s text-faint">body-xl (lead)</span><p class="body-xl">A operação que você constrói hoje define o negócio de amanhã.</p></div>
+          <div><span class="label-s text-faint">body-l</span><p class="body-l">Cada processo é uma órbita. Cada agente, uma força gravitacional.</p></div>
+          <div><span class="label-s text-faint">body-m</span><p class="body-m">Texto padrão do corpo — 16px, line-height 1.65.</p></div>
+          <div><span class="label-s text-faint">body-s</span><p class="body-s">Captions e metadata — secundário.</p></div>
+          <div><span class="label-s text-faint">body-xs</span><p class="body-xs">Fine print e termos legais.</p></div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Labels & Mono</h3>
+        <div class="flex flex-col gap-s">
+          <div><span class="section-label">Section Label</span></div>
+          <div><span class="label-l">Label L — 14px</span></div>
+          <div><span class="label-m">Label M — 12px</span></div>
+          <div><span class="label-s">Label S — 10px</span></div>
+          <div><code>code inline → npx orbti-framework</code></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SPACING ═══ -->
+    <section id="spacing" class="sg-section">
+      <div class="sg-section-inner">
+        <div class="sg-title">03 — Espaçamento</div>
+
+        <h3 class="display-m mb-m">Escala Fluid</h3>
+        <div class="flex flex-col gap-xs" style="max-width: 600px;">
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 4px; height: 24px; min-width: 4px;"></div>
+            <span class="label-s">4xs — 2-4px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 8px; height: 24px; min-width: 8px;"></div>
+            <span class="label-s">3xs — 4-8px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 12px; height: 24px; min-width: 12px;"></div>
+            <span class="label-s">2xs — 8-12px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 16px; height: 24px; min-width: 16px;"></div>
+            <span class="label-s">xs — 12-16px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 20px; height: 24px; min-width: 20px;"></div>
+            <span class="label-s">s — 16-20px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 32px; height: 24px; min-width: 32px;"></div>
+            <span class="label-s">m — 24-32px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 48px; height: 24px; min-width: 48px;"></div>
+            <span class="label-s">l — 32-48px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 72px; height: 24px; min-width: 72px;"></div>
+            <span class="label-s">xl — 48-72px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 96px; height: 24px; min-width: 96px;"></div>
+            <span class="label-s">2xl — 64-96px</span>
+          </div>
+          <div class="flex items-center gap-xs">
+            <div class="sg-space-block" style="width: 144px; height: 24px; min-width: 144px;"></div>
+            <span class="label-s">3xl — 96-144px</span>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-l">Border Radius</h3>
+        <div class="sg-row">
+          <div class="sg-radius-demo" style="border-radius: 4px;">xs 4px</div>
+          <div class="sg-radius-demo" style="border-radius: 6px;">s 6px</div>
+          <div class="sg-radius-demo" style="border-radius: 8px;">m 8px</div>
+          <div class="sg-radius-demo" style="border-radius: 12px;">l 12px</div>
+          <div class="sg-radius-demo" style="border-radius: 14px;">xl 14px</div>
+          <div class="sg-radius-demo" style="border-radius: 20px;">2xl 20px</div>
+          <div class="sg-radius-demo" style="border-radius: 100px;">pill</div>
+          <div class="sg-radius-demo" style="border-radius: 50%;">full</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ COMPONENTS ═══ -->
+    <section id="components" class="sg-section">
+      <div class="sg-section-inner">
+        <div class="sg-title">04 — Componentes</div>
+
+        <!-- Buttons -->
+        <h3 class="display-m mb-m">Botões</h3>
+        <div class="sg-row">
+          <div class="flex flex-col gap-xs">
+            <p class="label-s">Primary</p>
+            <div class="flex gap-xs items-center flex-wrap">
+              <button class="btn btn-primary btn-s">Small</button>
+              <button class="btn btn-primary btn-m">Medium</button>
+              <button class="btn btn-primary btn-l">Large</button>
+              <button class="btn btn-primary btn-xl">Extra Large</button>
+              <button class="btn btn-primary btn-m" disabled>Disabled</button>
+            </div>
+          </div>
+        </div>
+        <div class="sg-row">
+          <div class="flex flex-col gap-xs">
+            <p class="label-s">Secondary</p>
+            <div class="flex gap-xs items-center flex-wrap">
+              <button class="btn btn-secondary btn-s">Small</button>
+              <button class="btn btn-secondary btn-m">Medium</button>
+              <button class="btn btn-secondary btn-l">Large</button>
+              <button class="btn btn-secondary btn-xl">Extra Large</button>
+            </div>
+          </div>
+        </div>
+        <div class="sg-row">
+          <div class="flex flex-col gap-xs">
+            <p class="label-s">Ghost</p>
+            <div class="flex gap-xs items-center flex-wrap">
+              <button class="btn btn-ghost btn-s">Small</button>
+              <button class="btn btn-ghost btn-m">Medium</button>
+              <button class="btn btn-ghost btn-l">Large</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <h3 class="display-m mb-m mt-xl">Cards</h3>
+        <div class="cards-grid cards-grid-3" data-stagger>
+          <div class="card card-accent card-pillar">
+            <div class="card-label">Core</div>
+            <div class="card-title">Operações Inteligentes</div>
+            <div class="card-body">Processos, finanças, pessoas. O núcleo que mantém tudo girando com agentes AI-native.</div>
+            <div class="card-tags">
+              <span class="pill pill-s">Processos</span>
+              <span class="pill pill-s">RH</span>
+              <span class="pill pill-s">Financeiro</span>
+            </div>
+          </div>
+          <div class="card card-accent card-pillar">
+            <div class="card-label">Pulse</div>
+            <div class="card-title">O Pulso de Cada Interação</div>
+            <div class="card-body">CX, suporte, customer success. Sinta o ritmo dos seus clientes em tempo real.</div>
+            <div class="card-tags">
+              <span class="pill pill-s">CX</span>
+              <span class="pill pill-s">Suporte</span>
+              <span class="pill pill-s">CS</span>
+            </div>
+          </div>
+          <div class="card card-accent card-pillar">
+            <div class="card-label">Horizon</div>
+            <div class="card-title">Enxergue Além do Óbvio</div>
+            <div class="card-body">BI, growth, inteligência competitiva. Dados que viram decisões antes dos outros.</div>
+            <div class="card-tags">
+              <span class="pill pill-s">BI</span>
+              <span class="pill pill-s">Growth</span>
+              <span class="pill pill-s">C-Level</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-l">
+          <div class="card card-stat" style="max-width: 200px;">
+            <div class="stat-number" data-counter="340" data-suffix="%">340%</div>
+            <div class="stat-label">ROI Médio</div>
+          </div>
+        </div>
+
+        <!-- Pills & Tags -->
+        <h3 class="display-m mb-m mt-xl">Pills & Tags</h3>
+        <div class="pill-group">
+          <span class="pill">AI-Native</span>
+          <span class="pill">v1.0.3</span>
+          <span class="pill pill-filled">Framework</span>
+          <span class="pill pill-accent">Novo</span>
+          <span class="pill pill-s">Small</span>
+          <span class="pill pill-l">Large Pill</span>
+        </div>
+
+        <div class="flex gap-xs items-center mt-m">
+          <span class="badge badge-coral">3</span>
+          <span class="badge badge-muted">12</span>
+          <span class="badge badge-success">OK</span>
+        </div>
+
+        <!-- Framework Bar -->
+        <h3 class="display-m mb-m mt-xl">Framework Bar</h3>
+        <div class="framework-bar">
+          <div class="framework-letters">
+            <div class="fw-letter">O</div>
+            <div class="fw-letter">R</div>
+            <div class="fw-letter">B</div>
+            <div class="fw-letter">T</div>
+            <div class="fw-letter">I</div>
+          </div>
+          <div class="framework-body">
+            <span class="label-s">ORBTI Framework</span>
+            <p>Operações, Relações, Business Intelligence, Tecnologia, Inteligência — os 5 pilares que orbitam o seu negócio.</p>
+          </div>
+          <span class="npm-badge">npx orbti-framework</span>
+        </div>
+
+        <!-- Inputs -->
+        <h3 class="display-m mb-m mt-xl">Inputs & Forms</h3>
+        <div style="max-width: 480px;">
+          <div class="form-group">
+            <label class="form-label" for="name">Nome</label>
+            <input class="input" type="text" id="name" placeholder="Seu nome completo">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">E-mail</label>
+            <input class="input" type="email" id="email" placeholder="email@empresa.com">
+            <span class="form-hint">Usaremos para enviar o acesso.</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="company">Empresa</label>
+            <select class="select" id="company">
+              <option value="">Selecione o porte</option>
+              <option>1-50 colaboradores</option>
+              <option>51-200 colaboradores</option>
+              <option>201-1000 colaboradores</option>
+              <option>1000+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Mensagem</label>
+            <textarea class="textarea" id="message" placeholder="Conte sobre sua operação..."></textarea>
+          </div>
+          <div class="form-group">
+            <div class="flex gap-xs items-center">
+              <label class="checkbox-wrapper">
+                <input type="checkbox" class="checkbox">
+                <span class="checkbox-label">Aceito receber comunicações</span>
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="flex gap-xs items-center">
+              <span class="body-s">Dark mode</span>
+              <label class="toggle">
+                <input type="checkbox" checked>
+                <div class="toggle-track">
+                  <div class="toggle-thumb"></div>
+                </div>
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="error-demo">Campo com erro</label>
+            <input class="input input-error" type="text" id="error-demo" value="email-invalido">
+            <span class="form-error">E-mail inválido.</span>
+          </div>
+          <div class="mt-m">
+            <button class="btn btn-primary btn-l w-full">Agendar demonstração</button>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <h3 class="display-m mb-m mt-xl">Tabs com Auto-Rotate</h3>
+        <div class="tabs" data-auto-rotate="5000">
+          <div class="tab-list" role="tablist">
+            <button class="tab-btn tab-progress" role="tab" aria-selected="true">Core</button>
+            <button class="tab-btn" role="tab" aria-selected="false">Pulse</button>
+            <button class="tab-btn" role="tab" aria-selected="false">Horizon</button>
+          </div>
+          <div class="tab-panel" data-active="true" role="tabpanel">
+            <div class="card">
+              <div class="card-title">Orbti Core — Operações Inteligentes</div>
+              <div class="card-body">Agentes AI que executam processos operacionais com precisão cirúrgica. Financeiro, RH, Logística — tudo em órbita.</div>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel">
+            <div class="card">
+              <div class="card-title">Orbti Pulse — O Pulso do Cliente</div>
+              <div class="card-body">Monitore e responda a cada interação do cliente. Suporte, CX, Customer Success integrados por agentes inteligentes.</div>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel">
+            <div class="card">
+              <div class="card-title">Orbti Horizon — Inteligência Estratégica</div>
+              <div class="card-body">Dashboards preditivos, alertas de mercado, sinais fracos amplificados. Decisões antes dos outros.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ANIMATIONS ═══ -->
+    <section id="animations" class="sg-section">
+      <div class="sg-section-inner">
+        <div class="sg-title">05 — Animações</div>
+
+        <h3 class="display-m mb-m">Text Reveals</h3>
+        <div class="flex flex-col gap-l">
+          <div>
+            <span class="label-s text-faint">word-by-word (data-text-reveal="words")</span>
+            <h2 class="display-l" data-text-reveal="words">A operação que você constrói hoje define o negócio de amanhã.</h2>
+          </div>
+          <div>
+            <span class="label-s text-faint">line-by-line (data-text-reveal="lines")</span>
+            <p class="body-xl" data-text-reveal="lines">Cada processo é uma órbita. Cada agente, uma força gravitacional que mantém tudo girando com precisão.</p>
+          </div>
+          <div>
+            <span class="label-s text-faint">scramble (data-text-reveal="scramble")</span>
+            <p class="label-l" data-text-reveal="scramble">ORBTI FRAMEWORK v1.0</p>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-xl">Scroll Animations</h3>
+        <div class="cards-grid cards-grid-3">
+          <div class="card" data-animate="fade-up">
+            <div class="card-title">Fade Up</div>
+            <div class="card-body">data-animate="fade-up"</div>
+          </div>
+          <div class="card" data-animate="fade-up" data-delay="0.15">
+            <div class="card-title">Fade Up (delay)</div>
+            <div class="card-body">data-delay="0.15"</div>
+          </div>
+          <div class="card" data-animate="scale-up">
+            <div class="card-title">Scale Up</div>
+            <div class="card-body">data-animate="scale-up"</div>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-xl">CSS Animations</h3>
+        <div class="sg-row">
+          <div>
+            <span class="label-s text-faint">animate-glow</span>
+            <div style="width: 120px; height: 120px; background: var(--gradient-glow); border-radius: 50%;" class="animate-glow"></div>
+          </div>
+          <div>
+            <span class="label-s text-faint">animate-float</span>
+            <div style="width: 60px; height: 60px; background: var(--color-coral-sunset); border-radius: var(--radius-m);" class="animate-float"></div>
+          </div>
+          <div>
+            <span class="label-s text-faint">animate-dot-pulse</span>
+            <div class="flex gap-2xs">
+              <div style="width: 12px; height: 12px; background: var(--color-coral-sunset); border-radius: 50%;" class="animate-dot-pulse"></div>
+              <div style="width: 12px; height: 12px; background: var(--color-coral-sunset); border-radius: 50%;" class="animate-dot-pulse"></div>
+              <div style="width: 12px; height: 12px; background: var(--color-coral-sunset); border-radius: 50%;" class="animate-dot-pulse"></div>
+            </div>
+          </div>
+          <div>
+            <span class="label-s text-faint">link-arrow</span>
+            <a href="#" class="link-arrow">Ver mais</a>
+          </div>
+        </div>
+
+        <h3 class="display-m mb-m mt-xl">Easing Reference</h3>
+        <div style="max-width: 480px;">
+          <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+              <tr>
+                <th style="text-align: left; padding: 8px 0; border-bottom: 1px solid var(--color-border); font-family: var(--font-mono); font-size: var(--text-label-m); color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.1em;">Token</th>
+                <th style="text-align: left; padding: 8px 0; border-bottom: 1px solid var(--color-border); font-family: var(--font-mono); font-size: var(--text-label-m); color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.1em;">Uso</th>
+              </tr>
+            </thead>
+            <tbody style="font-size: var(--text-body-s); color: var(--color-text-secondary);">
+              <tr><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);"><code>ease-default</code></td><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);">Transições gerais</td></tr>
+              <tr><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);"><code>ease-snappy</code></td><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);">Text reveals, nav underline</td></tr>
+              <tr><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);"><code>ease-spring</code></td><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);">Micro-interações, toggles</td></tr>
+              <tr><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);"><code>ease-in-out</code></td><td style="padding: 6px 0; border-bottom: 1px solid var(--color-border-subtle);">Menu mobile, modais</td></tr>
+              <tr><td style="padding: 6px 0;"><code>ease-out</code></td><td style="padding: 6px 0;">Scroll reveals (power2.out)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CTA ═══ -->
+    <section class="cta-section" data-animate="fade-up">
+      <div class="section-inner">
+        <span class="section-label">Pronto para começar?</span>
+        <h2 class="display-l">Pare de adivinhar. Comece a orbitar.</h2>
+        <p class="lead" style="text-align: center;">Conheça o framework que une operações, clientes e inteligência em uma única órbita.</p>
+        <div class="btn-group">
+          <a href="#" class="btn btn-primary btn-xl">Agendar demonstração</a>
+          <a href="#" class="btn btn-secondary btn-xl">Ver documentação</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="display-s" style="font-weight: 900; letter-spacing: -0.04em;">ORBTI</span>
+        <p>A inteligência operacional que sua empresa precisa. Framework AI-native para empresas que pensam em órbita.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Produtos</h5>
+        <a href="#">Orbti Core</a>
+        <a href="#">Orbti Pulse</a>
+        <a href="#">Orbti Horizon</a>
+        <a href="#">Academy</a>
+      </div>
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <a href="#">Sobre</a>
+        <a href="#">Blog</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Contato</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Privacidade</a>
+        <a href="#">Termos</a>
+        <a href="#">Cookies</a>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ORBTI. Todos os direitos reservados.</span>
+        <span class="mono" style="font-size: var(--text-label-s); color: var(--color-text-faint);">Design System v1.0</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

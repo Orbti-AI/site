@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBTI Academy — Capacitação prática em Claude</title>
+  <meta name="description" content="Capacitação prática em Claude para líderes e times. Não é curso genérico de IA — é treinamento com casos reais do seu negócio, por quem é especialista em Claude.">
+  <meta name="theme-color" content="#1E0505">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ORBTI Academy — Capacitação prática em Claude">
+  <meta property="og:description" content="Seu time tem acesso à IA. Mas sabe usar de verdade? Academy ensina líderes e times a usar Claude como ferramenta de trabalho.">
+  <meta property="og:image" content="../assets/imagens/social/01-astronaut-hand-reaching.png">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="../design-system/main.css?v=2">
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="../css/product-page.css">
+</head>
+<body>
+
+  <!-- Skip to Content (a11y) -->
+  <a href="#main-content" class="skip-to-content">Pular para conteúdo</a>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Menu principal">
+    <a href="../index.html" class="nav-logo" aria-label="ORBTI - Página inicial">
+      <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+    </a>
+
+    <div class="nav-links desktop-only">
+      <!-- Serviços dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Serviços
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../servicos/core.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-core.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Core</span>
+              <span class="nav-dropdown-desc">Agentes para operações</span>
+            </div>
+          </a>
+          <a href="../servicos/pulse.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-pulse.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Pulse</span>
+              <span class="nav-dropdown-desc">Agentes para experiência do cliente</span>
+            </div>
+          </a>
+          <a href="../servicos/horizon.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-horizon.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Horizon</span>
+              <span class="nav-dropdown-desc">Agentes para inteligência estratégica</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Produtos dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Produtos
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../produtos/crm.html" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">ORBTI CRM</span>
+              <span class="nav-dropdown-desc">CRM comercial minimalista</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Academy dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Academy
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="index.html" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Estratégico</span>
+              <span class="nav-dropdown-desc">Claude para líderes</span>
+            </div>
+          </a>
+          <a href="index.html" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Operacional</span>
+              <span class="nav-dropdown-desc">Claude para times</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-primary btn-m desktop-only">Falar com a Academy</a>
+      <button class="nav-hamburger mobile-only" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="nav-hamburger-inner">
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="nav-mobile-menu" id="mobile-menu" data-open="false">
+      <a href="../servicos/core.html" class="nav-link">Serviços</a>
+      <a href="../produtos/crm.html" class="nav-link">Produtos</a>
+      <a href="index.html" class="nav-link">Academy</a>
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+      <a href="#cta" class="btn btn-primary btn-l">Falar com a Academy</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════════
+         S1: PRODUCT HERO
+         ═══════════════════════════════════════════════ -->
+    <section class="product-hero" id="hero">
+      <div class="section-inner">
+        <div class="product-hero-content">
+          <div class="product-hero-text">
+            <!-- Badge Pills -->
+            <div class="pill pill-filled" data-animate="fade-up">ESPECIALISTAS EM CLAUDE</div>
+            <div class="pill pill-filled" data-animate="fade-up" data-delay="0.1">TREINAMENTO PRÁTICO</div>
+            <div class="pill pill-filled" data-animate="fade-up" data-delay="0.2">RESULTADOS REAIS</div>
+
+            <!-- Headline -->
+            <h1 class="display-xl" data-animate="fade-up" data-delay="0.3">
+              Seu time tem acesso à IA.<br>
+              <span class="text-accent">Mas sabe usar de verdade?</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="body-xl" data-animate="fade-up" data-delay="0.4">
+              A ORBTI Academy ensina líderes e times a usar Claude como ferramenta de trabalho.
+              Não é curso genérico de IA. É capacitação prática, com casos reais do seu negócio,
+              por quem é especialista em Claude.
+            </p>
+
+            <!-- CTAs -->
+            <div class="hero-actions" data-animate="fade-up" data-delay="0.5">
+              <a href="#cta" class="btn btn-primary btn-l">Falar com a Academy <span class="btn-arrow">&rarr;</span></a>
+              <a href="#formatos" class="btn btn-secondary btn-l">Ver formatos de treinamento</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S2: POR QUE CLAUDE
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="por-que-claude">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">POR QUE CLAUDE</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Somos especialistas em Claude.<br>
+            Essa é a IA que usamos, construímos e respiramos.
+          </h2>
+          <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15">
+            Não ensinamos "IA genérica". Escolhemos Claude porque é a ferramenta
+            mais completa para trabalho profissional. E somos os especialistas
+            que vão ensinar seu time a extrair o máximo dela.
+          </p>
+        </div>
+
+        <div class="features-grid" data-stagger="0.15">
+          <!-- Feature 1 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Raciocínio profundo</h3>
+            <p>Claude pensa antes de responder. Análise real, não respostas superficiais.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Contexto longo</h3>
+            <p>Processa documentos inteiros, repositórios e bases de conhecimento.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Agentes que executam</h3>
+            <p>Com as ferramentas certas, agentes fazem tarefas completas — não só conversam.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Segurança by design</h3>
+            <p>Líder em AI safety. Para empresas, segurança não é detalhe — é requisito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S3: NOSSOS SERVIÇOS
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="servicos">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">NOSSOS SERVIÇOS</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Do C-level ao analista.<br>
+            Claude como ferramenta de trabalho em todos os níveis.
+          </h2>
+        </div>
+
+        <div class="pricing-grid" data-stagger="0.15" style="grid-template-columns: repeat(2, 1fr);">
+
+          <!-- Card 1: Academy Estratégico -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Academy Estratégico</h3>
+            <p class="body-s text-muted" style="margin-bottom: var(--space-xs);">Claude como Parceiro de Liderança</p>
+            <p>
+              Capacitação para líderes usarem Claude como parceiro estratégico — análise, decisão,
+              comunicação e planejamento. O líder que sabe usar IA não é substituído. É amplificado.
+            </p>
+            <div style="margin-top: var(--space-m); display: flex; flex-wrap: wrap; gap: var(--space-xs);">
+              <span class="pill pill-filled">C-level</span>
+              <span class="pill pill-filled">Diretores</span>
+              <span class="pill pill-filled">VPs</span>
+              <span class="pill pill-filled">Gestores</span>
+              <span class="pill pill-filled">Fundadores</span>
+            </div>
+            <blockquote style="margin-top: var(--space-m); border-left: 2px solid var(--color-accent); padding-left: var(--space-s); font-style: italic;">
+              "Briefings em 5 min. Análise de 50 páginas em 10 min. Decisões com profundidade que antes não tinha tempo de fazer."
+            </blockquote>
+            <div style="margin-top: var(--space-m);">
+              <a href="#cta" class="btn btn-primary btn-m">Conhecer o Estratégico <span class="btn-arrow">&rarr;</span></a>
+            </div>
+          </div>
+
+          <!-- Card 2: Academy Operacional -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Academy Operacional</h3>
+            <p class="body-s text-muted" style="margin-bottom: var(--space-xs);">Claude como Parceiro Operacional</p>
+            <p>
+              Capacitação para times usarem Claude no dia a dia — documentos, dados, processos, integrações.
+              Não é teoria sobre IA. É nunca mais perder 3 horas numa tarefa de 5 minutos.
+            </p>
+            <div style="margin-top: var(--space-m); display: flex; flex-wrap: wrap; gap: var(--space-xs);">
+              <span class="pill pill-filled">Analistas</span>
+              <span class="pill pill-filled">Operações</span>
+              <span class="pill pill-filled">Suporte</span>
+              <span class="pill pill-filled">Marketing</span>
+              <span class="pill pill-filled">Devs</span>
+              <span class="pill pill-filled">Backoffice</span>
+            </div>
+            <blockquote style="margin-top: var(--space-m); border-left: 2px solid var(--color-accent); padding-left: var(--space-s); font-style: italic;">
+              "50 PDFs processados em 20 min. Relatórios em 15 min. Emails de suporte 3x mais rápido."
+            </blockquote>
+            <div style="margin-top: var(--space-m);">
+              <a href="#cta" class="btn btn-primary btn-m">Conhecer o Operacional <span class="btn-arrow">&rarr;</span></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S4: FORMATOS
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="formatos">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">COMO FUNCIONA</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Três formatos. Escolha o que faz sentido para o momento do seu time.
+          </h2>
+        </div>
+
+        <div class="pricing-grid" data-stagger="0.15">
+
+          <!-- Format 1: Workshop -->
+          <div class="format-card pricing-card" data-animate="fade-up">
+            <h3>Workshop</h3>
+            <div class="format-duration pricing-price">1-4 dias</div>
+            <p>
+              Sessão intensiva ao vivo. Hands-on com dados reais do seu negócio.
+              Cada participante sai com agentes funcionando.
+            </p>
+            <p class="body-s text-muted" style="margin-top: var(--space-s);">
+              <strong>Ideal para:</strong> Capacitação rápida de um time ou grupo de líderes
+            </p>
+          </div>
+
+          <!-- Format 2: Consultoria + Treinamento -->
+          <div class="format-card pricing-card featured" data-animate="fade-up">
+            <h3>Consultoria + Treinamento</h3>
+            <div class="format-duration pricing-price">2-6 semanas</div>
+            <p>
+              Imersão no seu negócio. Mapeamento de processos, design de produção com agentes,
+              treinamento personalizado e implementação assistida.
+            </p>
+            <p class="body-s text-muted" style="margin-top: var(--space-s);">
+              <strong>Ideal para:</strong> Empresas que querem profundidade e personalização
+            </p>
+          </div>
+
+          <!-- Format 3: Programa Contínuo -->
+          <div class="format-card pricing-card" data-animate="fade-up">
+            <h3>Programa Contínuo</h3>
+            <div class="format-duration pricing-price">3-12 meses</div>
+            <p>
+              Acompanhamento mensal com sessões, métricas de adoção e evolução progressiva.
+              IA vira hábito, não evento.
+            </p>
+            <p class="body-s text-muted" style="margin-top: var(--space-s);">
+              <strong>Ideal para:</strong> Transformação cultural duradoura
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S5: RESULTADOS
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="resultados">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">RESULTADOS</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Medimos sucesso por adoção. Não por presença.
+          </h2>
+        </div>
+
+        <!-- Metrics -->
+        <div class="metrics-grid" data-stagger="0.15">
+          <div class="metric-block" data-animate="fade-up">
+            <span class="metric-number display-xl">80%+</span>
+            <span class="metric-label">dos participantes usando Claude diariamente após 30 dias</span>
+          </div>
+          <div class="metric-block" data-animate="fade-up">
+            <span class="metric-number display-xl">5-10h</span>
+            <span class="metric-label">economizadas por pessoa por semana</span>
+          </div>
+          <div class="metric-block" data-animate="fade-up">
+            <span class="metric-number display-xl">30 dias</span>
+            <span class="metric-label">para payback do investimento no programa</span>
+          </div>
+        </div>
+
+        <!-- Before/After Comparison Table -->
+        <div class="comparison-table" data-animate="fade-up" style="margin-top: var(--space-xl);">
+          <table>
+            <thead>
+              <tr>
+                <th>Tarefa</th>
+                <th>Antes</th>
+                <th>Com Claude</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Briefing para reunião</td>
+                <td>45 min</td>
+                <td><strong>5 min</strong></td>
+              </tr>
+              <tr>
+                <td>Análise de relatório (50 páginas)</td>
+                <td>2-3 horas</td>
+                <td><strong>10 min</strong></td>
+              </tr>
+              <tr>
+                <td>Consolidar 15 planilhas</td>
+                <td>4 horas</td>
+                <td><strong>10 min</strong></td>
+              </tr>
+              <tr>
+                <td>50 respostas de suporte</td>
+                <td>3 horas</td>
+                <td><strong>30 min</strong></td>
+              </tr>
+              <tr>
+                <td>Criar apresentação</td>
+                <td>3 horas</td>
+                <td><strong>20 min</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S6: CTA FINAL
+         ═══════════════════════════════════════════════ -->
+    <section class="section cta-product" id="cta">
+      <div class="section-inner text-center">
+        <h2 class="display-l" data-animate="fade-up">Pronto para que seu time use IA de verdade?</h2>
+        <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15" style="margin-top: var(--space-m);">
+          Uma conversa de 30 minutos. Entendemos seu contexto.
+          Recomendamos o formato ideal. Sem compromisso.
+        </p>
+        <div class="hero-actions" data-animate="fade-up" data-delay="0.3" style="margin-top: var(--space-l); justify-content: center;">
+          <a href="#" class="btn btn-primary btn-l">Agendar conversa <span class="btn-arrow">&rarr;</span></a>
+          <a href="#" class="btn btn-secondary btn-l">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+        <p>Feito com agentes, para quem acredita em agentes.</p>
+      </div>
+
+      <!-- Serviços -->
+      <div class="footer-col">
+        <h5>Serviços</h5>
+        <a href="../servicos/core.html">ORBTI Core</a>
+        <a href="../servicos/pulse.html">ORBTI Pulse</a>
+        <a href="../servicos/horizon.html">ORBTI Horizon</a>
+      </div>
+
+      <!-- Produtos -->
+      <div class="footer-col">
+        <h5>Produtos</h5>
+        <a href="../produtos/crm.html">ORBTI CRM</a>
+      </div>
+
+      <!-- Academy -->
+      <div class="footer-col">
+        <h5>Academy</h5>
+        <a href="index.html">Academy Estratégico</a>
+        <a href="index.html">Academy Operacional</a>
+      </div>
+
+      <!-- Empresa -->
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <a href="#">Sobre nós</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Contato</a>
+      </div>
+
+      <!-- Recursos -->
+      <div class="footer-col">
+        <h5>Recursos</h5>
+        <a href="#">Blog</a>
+        <a href="#">Documentação</a>
+        <a href="#">orbti-framework</a>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 ORBTI. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <span>&middot;</span>
+          <a href="#">Termos</a>
+          <span>&middot;</span>
+          <a href="#">LGPD</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="../design-system/animations/orbti-animations.js"></script>
+  <script src="../js/product-page.js"></script>
+</body>
+</html>

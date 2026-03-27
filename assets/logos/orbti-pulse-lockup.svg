@@ -1,0 +1,5 @@
+<svg viewBox="0 0 200 90" xmlns="http://www.w3.org/2000/svg">
+  <text x="10" y="48" font-family="Inter, -apple-system, system-ui, sans-serif" font-size="48" font-weight="900" fill="#FDF5F1" letter-spacing="-0.03em">ORBTI</text>
+  <circle cx="192" cy="32" r="3" fill="#E8704B" />
+  <text x="10" y="75" font-family="Inter, -apple-system, system-ui, sans-serif" font-size="16" font-weight="400" fill="#E8704B" letter-spacing="-0.03em">Pulse</text>
+</svg>

@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBTI Horizon — Agentes para inteligência estratégica</title>
+  <meta name="description" content="Agentes de inteligência estratégica que entregam respostas, alertas e recomendações acionáveis. Um parceiro estratégico AI-native que trabalha 24/7 analisando o que importa.">
+  <meta name="theme-color" content="#1E0505">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ORBTI Horizon — Agentes para inteligência estratégica">
+  <meta property="og:description" content="Enxergue além do óbvio. Agentes AI-native para inteligência estratégica e decisões baseadas em dados.">
+  <meta property="og:image" content="../assets/imagens/social/01-astronaut-hand-reaching.png">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="../design-system/main.css?v=2">
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="../css/product-page.css">
+</head>
+<body>
+
+  <!-- Skip to Content (a11y) -->
+  <a href="#main-content" class="skip-to-content">Pular para conteúdo</a>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Menu principal">
+    <a href="../index.html" class="nav-logo" aria-label="ORBTI - Página inicial">
+      <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+    </a>
+
+    <div class="nav-links desktop-only">
+      <!-- Serviços dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Serviços
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="core.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-core.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Core</span>
+              <span class="nav-dropdown-desc">Agentes para operações</span>
+            </div>
+          </a>
+          <a href="pulse.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-pulse.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Pulse</span>
+              <span class="nav-dropdown-desc">Agentes para experiência do cliente</span>
+            </div>
+          </a>
+          <a href="horizon.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-horizon.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Horizon</span>
+              <span class="nav-dropdown-desc">Agentes para inteligência estratégica</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Produtos dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Produtos
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../produtos/crm.html" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">ORBTI CRM</span>
+              <span class="nav-dropdown-desc">CRM comercial minimalista</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Academy dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Academy
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Estratégico</span>
+              <span class="nav-dropdown-desc">Claude para líderes</span>
+            </div>
+          </a>
+          <a href="../academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Operacional</span>
+              <span class="nav-dropdown-desc">Claude para times</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-primary btn-m desktop-only">Falar com a ORBTI</a>
+      <button class="nav-hamburger mobile-only" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="nav-hamburger-inner">
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="nav-mobile-menu" id="mobile-menu" data-open="false">
+      <a href="core.html" class="nav-link">Serviços</a>
+      <a href="../produtos/crm.html" class="nav-link">Produtos</a>
+      <a href="../academy/" class="nav-link">Academy</a>
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+      <a href="#cta" class="btn btn-primary btn-l">Falar com a ORBTI</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════════
+         S1: PRODUCT HERO
+         ═══════════════════════════════════════════════ -->
+    <section class="product-hero" id="hero">
+      <div class="section-inner">
+        <div class="product-hero-content">
+          <div class="product-hero-text">
+            <!-- Badge -->
+            <div class="pill pill-filled" data-animate="fade-up">ORBTI HORIZON</div>
+
+            <!-- Icon -->
+            <img src="../assets/icones/icon-orbti-horizon.svg" alt="ORBTI Horizon" width="96" height="96" class="product-hero-icon" data-animate="fade-up">
+
+            <!-- Headline -->
+            <h1 class="display-xl" data-animate="fade-up">
+              Enxergue além<br>
+              <span class="text-accent">do óbvio.</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="body-xl" data-animate="fade-up" data-delay="0.2">
+              Agentes de inteligência estratégica que não entregam dashboards — entregam respostas,
+              alertas e recomendações acionáveis. Um parceiro estratégico que trabalha 24/7
+              analisando o que importa enquanto você dorme.
+            </p>
+
+            <!-- CTAs -->
+            <div class="hero-actions" data-animate="fade-up" data-delay="0.4">
+              <a href="#cta" class="btn btn-primary btn-l">Agendar demonstração do Horizon <span class="btn-arrow">&rarr;</span></a>
+              <a href="#usecases" class="btn btn-secondary btn-l">Ver casos de uso</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S2: O PROBLEMA
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark problem-section" id="problema">
+      <div class="section-inner section-narrow text-center">
+        <span class="section-label" data-animate="fade-up">DADOS SEM DIREÇÃO</span>
+
+        <h2 class="display-l" data-animate="fade-up">
+          Afogados em dados.<br>
+          Famintos por insights.
+        </h2>
+
+        <div data-animate="fade-up" data-delay="0.2" style="margin-top: var(--space-m);">
+          <p class="lead mx-auto">
+            Dashboards acumulam poeira. Relatórios chegam tarde demais. Decisões estratégicas
+            são tomadas no feeling porque extrair a informação certa, na hora certa, é difícil demais.
+            Times de BI estão sempre no gargalo.
+          </p>
+          <p class="lead mx-auto" style="margin-top: var(--space-s);">
+            O Horizon não é um dashboard bonito. É um agente que pensa sobre seus dados enquanto
+            você dorme. Quando você chega de manhã, ele já sabe o que mudou, o que importa e o que
+            você deveria fazer a respeito.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S3: COMO FUNCIONA
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="como-funciona">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">COMO FUNCIONA</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Pergunte. Receba respostas. Não gráficos.
+          </h2>
+        </div>
+
+        <div class="how-grid" data-stagger="0.15">
+          <!-- Block 1 -->
+          <div class="how-block" data-step="01" data-animate="fade-up">
+            <h3>Linguagem natural, análises profundas</h3>
+            <p>
+              Pergunte qualquer coisa sobre o negócio em português.
+              O Horizon busca as respostas certas, cruza fontes
+              e entrega análises com fontes e metodologia.
+            </p>
+          </div>
+
+          <!-- Block 2 -->
+          <div class="how-block" data-step="02" data-animate="fade-up">
+            <h3>Alertas antes que você pergunte</h3>
+            <p>
+              O agente monitora seus KPIs 24/7. Não espera limites pré-definidos —
+              detecta mudanças automaticamente via análise inteligente. Quando algo muda,
+              você recebe: o que aconteceu, por que provavelmente aconteceu
+              e o que fazer a respeito.
+            </p>
+          </div>
+
+          <!-- Block 3 -->
+          <div class="how-block" data-step="03" data-animate="fade-up">
+            <h3>De dados para direção</h3>
+            <p>
+              Projeções com múltiplos cenários. Comparativos competitivos atualizados.
+              Briefings executivos automáticos. O Horizon transforma
+              dados em decisões, não em slides.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S4: FUNCIONALIDADES
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="funcionalidades">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">FUNCIONALIDADES</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Inteligência estratégica completa. Não mais um BI tool.
+          </h2>
+        </div>
+
+        <div class="features-tabs" data-animate="fade-up">
+          <!-- Tab Navigation -->
+          <div class="features-tab-nav" role="tablist">
+            <button class="features-tab-btn active" role="tab" aria-selected="true" aria-controls="tab-panel-1" id="tab-1">Ask Your Data</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-2" id="tab-2">Alertas</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-3" id="tab-3">Forecast</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-4" id="tab-4">Competitiva</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-5" id="tab-5">Briefings</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-6" id="tab-6">Governança</button>
+          </div>
+
+          <!-- Tab Panels -->
+          <div class="features-tab-panel active" role="tabpanel" id="tab-panel-1" aria-labelledby="tab-1">
+            <h3>Perguntas em Linguagem Natural</h3>
+            <p>
+              Interface onde qualquer pessoa pergunta sobre o negócio
+              e recebe análises profundas em texto, tabelas e gráficos.
+            </p>
+            <ul>
+              <li>Busca inteligente nos seus dados</li>
+              <li>Respostas com citação de fontes</li>
+              <li>Histórico reutilizável de perguntas</li>
+              <li>Acesso via web, Slack, Teams ou API</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-2" aria-labelledby="tab-2" hidden>
+            <h3>Sistema de Alertas Inteligentes</h3>
+            <p>
+              Monitoramento contínuo com detecção de anomalias
+              via análise estatística — não apenas thresholds fixos.
+            </p>
+            <ul>
+              <li>Detecção de anomalias e tendências</li>
+              <li>Alertas com causa provável e ação sugerida</li>
+              <li>Priorização por impacto no negócio</li>
+              <li>Canais: email, Slack, SMS, push</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-3" aria-labelledby="tab-3" hidden>
+            <h3>Forecast e Simulação</h3>
+            <p>
+              Projeções baseadas em dados históricos + sinais em tempo real.
+              Simulações what-if interativas.
+            </p>
+            <ul>
+              <li>Cenários automáticos (conservador, base, otimista)</li>
+              <li>Simulações what-if interativas</li>
+              <li>Calibração contínua de modelos</li>
+              <li>Exportação para apresentações</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-4" aria-labelledby="tab-4" hidden>
+            <h3>Inteligência Competitiva</h3>
+            <p>
+              Monitoramento de concorrentes em fontes públicas.
+              Comparativos competitivos sempre atualizados.
+            </p>
+            <ul>
+              <li>Detecção: pricing, produtos, hiring, funding</li>
+              <li>Comparativos automáticos</li>
+              <li>Briefings competitivos periódicos</li>
+              <li>Win/loss analysis com dados do CRM</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-5" aria-labelledby="tab-5" hidden>
+            <h3>Relatórios e Briefings Executivos</h3>
+            <p>
+              Relatórios automáticos em cadência configurável.
+              Templates por audiência. Detalhamento visual sob demanda.
+            </p>
+            <ul>
+              <li>Templates: board, C-level, all-hands, investidores</li>
+              <li>Dados quantitativos + narrativa qualitativa</li>
+              <li>Exportação: PDF, PPTX, Notion, email</li>
+              <li>Destaque automático de mudanças e riscos</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-6" aria-labelledby="tab-6" hidden>
+            <h3>Governança de Dados</h3>
+            <p>
+              Controle de acesso, métricas oficiais, audit trail.
+              Single source of truth para toda a empresa.
+            </p>
+            <ul>
+              <li>Acesso granular por usuário e nível</li>
+              <li>Métricas oficiais definidas</li>
+              <li>Audit trail completo</li>
+              <li>Processamento seguro de consultas complexas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S5: CASOS DE USO
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="usecases">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">CASOS DE USO</span>
+          <h2 class="display-l" data-animate="fade-up">
+            De perguntas ad-hoc a briefings para o board.
+          </h2>
+        </div>
+
+        <div class="usecase-grid" data-stagger="0.1">
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Analista de Negócio</h4>
+            <p>Responde perguntas sobre o negócio em linguagem natural, cruzando múltiplas fontes de dados.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Alertas Estratégicos</h4>
+            <p>Monitora KPIs e alerta sobre anomalias, tendências e oportunidades — antes de atingir limiares.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Inteligência Competitiva</h4>
+            <p>Acompanha movimentos do mercado e concorrentes. Comparativos competitivos sempre atualizados.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Forecast Inteligente</h4>
+            <p>Projeta cenários de receita, churn e crescimento com base em dados históricos e sinais.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Síntese Executiva</h4>
+            <p>Consolida informações de múltiplas áreas em briefings automáticos para liderança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S6: MÉTRICAS DE IMPACTO
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="metricas">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">IMPACTO</span>
+          <h2 class="display-l" data-animate="fade-up">
+            A decisão certa no momento certo.<br>
+            Não tem preço. Mas tem ROI.
+          </h2>
+        </div>
+
+        <div class="metrics-grid" data-stagger="0.1">
+          <div class="metric-card" data-animate="fade-up">
+            <div class="metric-value">De dias para minutos</div>
+            <div class="metric-label">Tempo de acesso a insights</div>
+            <p class="metric-context">Democratização de dados</p>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <div class="metric-value">60-80%</div>
+            <div class="metric-label">Tempo economizado do time de BI</div>
+            <p class="metric-context">Perguntas ad-hoc resolvidas pelo agente</p>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <div class="metric-value">5-10x</div>
+            <div class="metric-label">ROI no primeiro ano</div>
+            <p class="metric-context">Uma decisão melhor já paga o investimento</p>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <div class="metric-value">2-5 meses</div>
+            <div class="metric-label">Payback médio</div>
+            <p class="metric-context">Tempo para recuperar o investimento</p>
+          </div>
+        </div>
+
+        <div class="text-center" data-animate="fade-up" style="margin-top: var(--space-l);">
+          <p class="lead mx-auto" style="max-width: 720px;">
+            O Horizon é o produto mais fácil de justificar. Uma única decisão estratégica melhor
+            — evitar um investimento errado, identificar uma oportunidade antes do concorrente,
+            antecipar uma crise — pode pagar o investimento anual inteiro.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S7: PRICING
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="pricing">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">INVESTIMENTO</span>
+          <h2 class="display-l" data-animate="fade-up">Pague por inteligência. Não por software.</h2>
+        </div>
+
+        <div class="pricing-grid" data-stagger="0.15">
+          <!-- Insight -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Insight</h3>
+            <div class="pricing-price">A partir de R$ 6.000<span>/mês</span></div>
+            <p class="pricing-desc">1 agente, 3 fontes, 500 consultas/mês, alertas básicos</p>
+          </div>
+
+          <!-- Intelligence (Featured) -->
+          <div class="pricing-card featured" data-animate="fade-up">
+            <h3>Intelligence</h3>
+            <div class="pricing-price">A partir de R$ 12.000<span>/mês</span></div>
+            <p class="pricing-desc">3 agentes, 10 fontes, consultas ilimitadas, forecast</p>
+          </div>
+
+          <!-- Strategic -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Strategic</h3>
+            <div class="pricing-price">A partir de R$ 30.000<span>/mês</span></div>
+            <p class="pricing-desc">Agentes e fontes ilimitados, competitiva, briefings, CSM</p>
+          </div>
+
+          <!-- Enterprise -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Enterprise</h3>
+            <div class="pricing-price">Sob consulta</div>
+            <p class="pricing-desc">Tudo + SLA dedicado, on-premise, customizações</p>
+          </div>
+        </div>
+
+        <div class="text-center" data-animate="fade-up" style="margin-top: var(--space-l);">
+          <a href="#cta" class="btn btn-primary btn-m">Falar sobre pricing <span class="btn-arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S8: CTA FINAL
+         ═══════════════════════════════════════════════ -->
+    <section class="section cta-product" id="cta">
+      <div class="section-inner text-center">
+        <h2 class="display-l" data-animate="fade-up">
+          Seus dados já sabem a resposta.<br>
+          O Horizon vai encontrá-la.
+        </h2>
+        <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15" style="margin-top: var(--space-m);">
+          Vamos mapear suas fontes de dados e as perguntas que você precisa
+          responder. 30 minutos. Sem relatório que ninguém lê.
+        </p>
+        <div class="flex justify-center" data-animate="fade-up" data-delay="0.3" style="margin-top: var(--space-l);">
+          <a href="#" class="btn btn-primary btn-l">Agendar demonstração do Horizon <span class="btn-arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S9: CROSS NAVIGATION
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark cross-nav" id="cross-nav">
+      <div class="section-inner text-center">
+        <p class="section-label" data-animate="fade-up">CONHEÇA TAMBÉM</p>
+        <div class="cross-nav-links" data-stagger="0.1">
+          <a href="core.html" class="cross-nav-link" data-animate="fade-up">
+            <img src="../assets/icones/icon-orbti-core.svg" alt="" width="40" height="40">
+            <span class="cross-nav-title">ORBTI Core</span>
+            <span class="cross-nav-desc">Agentes para operações</span>
+          </a>
+          <a href="pulse.html" class="cross-nav-link" data-animate="fade-up">
+            <img src="../assets/icones/icon-orbti-pulse.svg" alt="" width="40" height="40">
+            <span class="cross-nav-title">ORBTI Pulse</span>
+            <span class="cross-nav-desc">Agentes para experiência do cliente</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+        <p>Feito com agentes, para quem acredita em agentes.</p>
+      </div>
+
+      <!-- Serviços -->
+      <div class="footer-col">
+        <h5>Serviços</h5>
+        <a href="core.html">ORBTI Core</a>
+        <a href="pulse.html">ORBTI Pulse</a>
+        <a href="horizon.html">ORBTI Horizon</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <!-- Produtos -->
+      <div class="footer-col">
+        <h5>Produtos</h5>
+        <a href="../produtos/crm.html">ORBTI CRM</a>
+      </div>
+
+      <!-- Academy -->
+      <div class="footer-col">
+        <h5>Academy</h5>
+        <a href="../academy/">Academy Estratégico</a>
+        <a href="../academy/">Academy Operacional</a>
+      </div>
+
+      <!-- Empresa -->
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <a href="#">Sobre nós</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Contato</a>
+      </div>
+
+      <!-- Recursos -->
+      <div class="footer-col">
+        <h5>Recursos</h5>
+        <a href="#">Blog</a>
+        <a href="#">Documentação</a>
+        <a href="#">orbti-framework</a>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 ORBTI. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <span>&middot;</span>
+          <a href="#">Termos</a>
+          <span>&middot;</span>
+          <a href="#">LGPD</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="../design-system/animations/orbti-animations.js"></script>
+  <script src="../js/product-page.js"></script>
+</body>
+</html>

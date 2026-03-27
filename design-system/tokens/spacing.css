@@ -1,0 +1,67 @@
+/* ═══════════════════════════════════════════════════════════════
+   ORBTI Design System — Spacing, Layout & Structure Tokens
+
+   Scale: 10-tier fluid via clamp()
+   Grid: 12-column with container queries
+   Refs: Anthropic (grid + container queries), Tesoro (breakout grid)
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ─── Spacing Scale (fluid) ─── */
+  --space-4xs:    clamp(0.125rem, 0.1rem + 0.1vw, 0.25rem);     /*  2-4px   */
+  --space-3xs:    clamp(0.25rem, 0.2rem + 0.2vw, 0.5rem);       /*  4-8px   */
+  --space-2xs:    clamp(0.5rem, 0.4rem + 0.4vw, 0.75rem);       /*  8-12px  */
+  --space-xs:     clamp(0.75rem, 0.65rem + 0.4vw, 1rem);        /* 12-16px  */
+  --space-s:      clamp(1rem, 0.9rem + 0.4vw, 1.25rem);         /* 16-20px  */
+  --space-m:      clamp(1.5rem, 1.3rem + 0.8vw, 2rem);          /* 24-32px  */
+  --space-l:      clamp(2rem, 1.6rem + 1.6vw, 3rem);            /* 32-48px  */
+  --space-xl:     clamp(3rem, 2.4rem + 2.4vw, 4.5rem);          /* 48-72px  */
+  --space-2xl:    clamp(4rem, 3.2rem + 3.2vw, 6rem);            /* 64-96px  */
+  --space-3xl:    clamp(6rem, 4.8rem + 4.8vw, 9rem);            /* 96-144px */
+
+  /* ─── Section Padding ─── */
+  --section-py:       var(--space-2xl);
+  --section-px:       clamp(1.5rem, 1rem + 2vw, 3rem);
+
+  /* ─── Site Margins & Widths ─── */
+  --site-margin:          clamp(1.5rem, 1.082rem + 3.918vw, 5rem);
+  --site-max-width:       1280px;
+  --site-content-width:   calc(min(var(--site-max-width), 100vw) - var(--site-margin) * 2);
+
+  /* ─── Grid ─── */
+  --grid-columns:         12;
+  --grid-gap:             clamp(1rem, 0.8rem + 0.8vw, 1.5rem);
+
+  /* ─── Containers ─── */
+  --container-max:        1280px;
+  --container-narrow:     720px;
+  --container-wide:       1440px;
+
+  /* ─── Border Radius ─── */
+  --radius-xs:     4px;
+  --radius-s:      6px;
+  --radius-m:      8px;
+  --radius-l:      12px;
+  --radius-xl:     14px;
+  --radius-2xl:    20px;
+  --radius-pill:   100px;
+  --radius-full:   50%;
+
+  /* ─── Z-Index Layers ─── */
+  --z-base:        0;
+  --z-dropdown:    100;
+  --z-sticky:      200;
+  --z-nav:         300;
+  --z-overlay:     400;
+  --z-modal:       500;
+  --z-toast:       600;
+  --z-tooltip:     700;
+
+  /* ─── Component Sizes ─── */
+  --nav-height:          4.25rem;
+  --nav-banner-height:   2.75rem;
+  --btn-height-s:        2rem;
+  --btn-height-m:        2.5rem;
+  --btn-height-l:        3rem;
+  --btn-height-xl:       3.5rem;
+}

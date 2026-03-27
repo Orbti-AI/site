@@ -1,0 +1,60 @@
+/* ═══════════════════════════════════════════════════════════════
+   ORBTI Design System — Typography Tokens
+
+   Families: Inter (sans) + JetBrains Mono (mono)
+   Scale: Fluid via clamp() — zero breakpoints
+   Refs: Anthropic (clamp system), Purpose Talent (weight hierarchy),
+         Ruul (Inter versatility)
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ─── Font Families ─── */
+  --font-sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono:  'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+  /* ─── Display Scale (fluid) ─── */
+  --text-display-xxl:   clamp(2.5rem, 2rem + 2.1vw, 4.5rem);
+  --text-display-xl:    clamp(2rem, 1.65rem + 1.5vw, 3.25rem);
+  --text-display-l:     clamp(1.625rem, 1.4rem + 0.95vw, 2.375rem);
+  --text-display-m:     clamp(1.375rem, 1.3rem + 0.327vw, 1.75rem);
+  --text-display-s:     clamp(1.125rem, 1.06rem + 0.27vw, 1.3rem);
+
+  /* ─── Body Scale ─── */
+  --text-body-xl:       clamp(1.125rem, 1.06rem + 0.27vw, 1.3rem);
+  --text-body-l:        clamp(1rem, 0.97rem + 0.13vw, 1.1rem);
+  --text-body-m:        0.9375rem;
+  --text-body-s:        0.8125rem;
+  --text-body-xs:       0.6875rem;
+
+  /* ─── Label / Mono Scale ─── */
+  --text-label-l:       0.875rem;
+  --text-label-m:       0.75rem;
+  --text-label-s:       0.625rem;
+  --text-mono:          clamp(0.8rem, 0.531rem + 1.469vw, 1rem);
+
+  /* ─── Line Heights ─── */
+  --leading-display:    1.1;
+  --leading-heading:    1.25;
+  --leading-body:       1.65;
+  --leading-tight:      1.3;
+  --leading-mono:       1.5;
+  --leading-none:       1;
+
+  /* ─── Letter Spacing ─── */
+  --tracking-display:   -0.04em;
+  --tracking-heading:   -0.02em;
+  --tracking-body:      0;
+  --tracking-label:     0.12em;
+  --tracking-mono:      0.02em;
+  --tracking-wide:      0.3em;
+  --tracking-cta:       0.02em;
+
+  /* ─── Font Weights ─── */
+  --weight-light:       300;
+  --weight-regular:     400;
+  --weight-medium:      500;
+  --weight-semibold:    600;
+  --weight-bold:        700;
+  --weight-extrabold:   800;
+  --weight-black:       900;
+}

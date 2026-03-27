@@ -1,0 +1,182 @@
+/* ═══════════════════════════════════════════════════════════════
+   ORBTI Design System — Base Reset & Global Styles
+
+   Modern CSS reset + ORBTI global defaults.
+   Dark-first, warm always.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Box Model Reset ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Document ─── */
+html {
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  tab-size: 4;
+  hanging-punctuation: first last;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-m);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  background-image:
+    linear-gradient(rgba(253, 245, 241, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(253, 245, 241, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+/* ─── Text Selection (Hurry Up inspiration — brand-colored) ─── */
+::selection {
+  background-color: var(--color-text-selection);
+  color: var(--color-text-primary-dark);
+}
+
+::-moz-selection {
+  background-color: var(--color-text-selection);
+  color: var(--color-text-primary-dark);
+}
+
+/* ─── Scrollbar (subtle, branded) ─── */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-scrollbar-thumb);
+  border-radius: var(--radius-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(253, 245, 241, 0.45);
+}
+
+/* Firefox scrollbar */
+@supports (scrollbar-color: auto) {
+  html {
+    scrollbar-color: var(--color-scrollbar-thumb) var(--color-scrollbar-track);
+    scrollbar-width: thin;
+  }
+}
+
+/* ─── Media defaults ─── */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+  font-style: italic;     /* Alt text styling */
+  vertical-align: middle;
+}
+
+/* ─── Interactive elements ─── */
+a {
+  color: var(--color-link);
+  text-decoration: none;
+  transition: var(--transition-color);
+}
+
+a:hover {
+  color: var(--color-link-hover);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ─── Focus ─── */
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 3px;
+  border-radius: var(--radius-xs);
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ─── Lists ─── */
+ul, ol {
+  list-style: none;
+}
+
+/* ─── Tables ─── */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* ─── Semantic structure ─── */
+main {
+  display: block; /* IE11 */
+}
+
+/* ─── Skip to content (a11y) ─── */
+.skip-to-content {
+  position: absolute;
+  top: -100%;
+  left: var(--site-margin);
+  z-index: calc(var(--z-tooltip) + 1);
+  padding: var(--space-2xs) var(--space-xs);
+  background: var(--color-accent);
+  color: var(--color-bg-light);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-body-s);
+  border-radius: 0 0 var(--radius-s) var(--radius-s);
+  transition: top var(--duration-fast) var(--ease-default);
+}
+
+.skip-to-content:focus {
+  top: 0;
+}
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

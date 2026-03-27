@@ -1,0 +1,233 @@
+/* ═══════════════════════════════════════════════════════════════
+   ORBTI Design System — Animation Classes
+
+   CSS-only animations + utility classes for GSAP integration.
+   Refs: Anthropic (word reveal), Habito (scramble), Rootly (progress),
+         Springboards (dot grid), Sandbar (blur focus)
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ═══ GSAP INTEGRATION CLASSES ═══
+   These classes set initial states. GSAP animates FROM these states.
+   Add [data-animate] to elements → JS initializes them as invisible.
+   ScrollTrigger reveals them on scroll.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Initial hidden states — ONLY when JS is ready (html.js-ready).
+   Without JS, everything is visible by default (progressive enhancement). */
+html.js-ready [data-animate] {
+  opacity: 0;
+}
+
+html.js-ready [data-animate="fade-up"] {
+  opacity: 0;
+  transform: translateY(var(--reveal-offset-y));
+}
+
+html.js-ready [data-animate="fade-down"] {
+  opacity: 0;
+  transform: translateY(calc(var(--reveal-offset-y) * -1));
+}
+
+html.js-ready [data-animate="fade-left"] {
+  opacity: 0;
+  transform: translateX(var(--reveal-offset-y));
+}
+
+html.js-ready [data-animate="fade-right"] {
+  opacity: 0;
+  transform: translateX(calc(var(--reveal-offset-y) * -1));
+}
+
+html.js-ready [data-animate="scale-up"] {
+  opacity: 0;
+  transform: scale(0.92);
+}
+
+html.js-ready [data-animate="scale-rotate"] {
+  opacity: 0;
+  transform: scale(0) rotate(-90deg);
+}
+
+/* When GSAP reveals elements */
+[data-animate].is-revealed {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Text reveal targets (GSAP SplitText handles these) */
+[data-text-reveal] {
+  opacity: 1; /* Container stays visible, inner words/lines animate */
+}
+
+/* Stagger children — only hidden when JS ready */
+html.js-ready [data-stagger] > * {
+  opacity: 0;
+  transform: translateY(var(--reveal-offset-y-sm));
+}
+
+[data-stagger].is-revealed > * {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* ═══ CSS KEYFRAME ANIMATIONS ═══ */
+
+/* ─── Glow Pulse (hero decorative) ─── */
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.15; transform: scale(1); }
+  50%      { opacity: 0.25; transform: scale(1.05); }
+}
+
+.animate-glow {
+  animation: glow-pulse 4s ease-in-out infinite;
+}
+
+/* ─── Dot Pulse (loading indicator) ─── */
+@keyframes dot-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50%      { opacity: 1;   transform: scale(1); }
+}
+
+.animate-dot-pulse {
+  animation: dot-pulse 1.4s ease-in-out infinite;
+}
+
+.animate-dot-pulse:nth-child(2) { animation-delay: 0.2s; }
+.animate-dot-pulse:nth-child(3) { animation-delay: 0.4s; }
+
+/* ─── Spin (loading) ─── */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* ─── Gradient Shift (background animation, Tesoro inspiration) ─── */
+@keyframes gradient-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 5s ease infinite;
+}
+
+/* ─── Float (subtle hover effect) ─── */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ─── Slide In (for mobile menu, modals) ─── */
+@keyframes slide-in-right {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes slide-in-up {
+  from { transform: translateY(100%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ─── Progress Bar Fill (tabs auto-rotate) ─── */
+@keyframes progress-fill {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* ─── Scramble placeholder (visual only — JS does real scramble) ─── */
+@keyframes text-flicker {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.6; }
+}
+
+.animate-scramble-placeholder {
+  animation: text-flicker 0.1s steps(2) infinite;
+}
+
+/* ═══ HOVER / INTERACTION EFFECTS ═══ */
+
+/* ─── Link Underline (dual-direction, Habito inspiration) ─── */
+.link-underline {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.06em;
+  text-decoration-color: var(--color-terracotta);
+  transition: text-decoration-color var(--duration-fast) var(--ease-default);
+}
+
+.link-underline:hover {
+  text-decoration-color: var(--color-coral-sunset);
+}
+
+/* ─── Link Arrow (CTA style) ─── */
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3xs);
+  font-weight: var(--weight-semibold);
+  color: var(--color-coral-sunset);
+  transition: gap var(--duration-base) var(--ease-snappy);
+}
+
+.link-arrow::after {
+  content: '\2192'; /* → */
+  transition: transform var(--duration-base) var(--ease-snappy);
+}
+
+.link-arrow:hover {
+  gap: var(--space-2xs);
+}
+
+.link-arrow:hover::after {
+  transform: translateX(4px);
+}
+
+/* ─── Blur Focus (Sandbar carousel inspiration) ─── */
+.blur-inactive {
+  filter: blur(16px);
+  transform: scale(0.85);
+  opacity: 0.4;
+  transition:
+    filter var(--duration-slow) var(--ease-default),
+    transform var(--duration-slow) var(--ease-default),
+    opacity var(--duration-slow) var(--ease-default);
+}
+
+.blur-inactive.is-active {
+  filter: blur(0);
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* ═══ REDUCED MOTION ═══ */
+@media (prefers-reduced-motion: reduce) {
+  [data-animate],
+  [data-animate="fade-up"],
+  [data-animate="fade-down"],
+  [data-animate="fade-left"],
+  [data-animate="fade-right"],
+  [data-animate="scale-up"],
+  [data-animate="scale-rotate"],
+  [data-stagger] > * {
+    opacity: 1;
+    transform: none;
+  }
+
+  .animate-glow,
+  .animate-dot-pulse,
+  .animate-spin,
+  .animate-gradient,
+  .animate-float,
+  .animate-scramble-placeholder {
+    animation: none;
+  }
+}

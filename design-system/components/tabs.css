@@ -1,0 +1,130 @@
+/* ═══════════════════════════════════════════════════════════════
+   ORBTI Design System — Tabs with Auto-Rotate
+
+   Inspired by Rootly — auto-rotating tabs with progress bar.
+   Pauses on hover. GSAP handles JS logic.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Tab Container ─── */
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+/* ─── Tab List ─── */
+.tab-list {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--color-border);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tab-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─── Tab Button ─── */
+.tab-btn {
+  position: relative;
+  flex: 1;
+  padding: var(--space-xs) var(--space-s);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-s);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  white-space: nowrap;
+  transition: color var(--duration-base) var(--ease-default);
+}
+
+.tab-btn:hover {
+  color: var(--color-text-secondary);
+}
+
+.tab-btn[aria-selected="true"] {
+  color: var(--color-text);
+}
+
+/* ─── Tab Progress Bar ─── */
+.tab-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-coral-sunset);
+  transition: none;
+}
+
+.tab-btn[aria-selected="true"]::after {
+  width: 0;
+  /* Width animated by JS (0% → 100% over --duration-tab) */
+}
+
+.tab-btn[aria-selected="true"].tab-progress::after {
+  animation: tab-fill var(--duration-tab) linear forwards;
+}
+
+@keyframes tab-fill {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* Pause animation on hover */
+.tabs:hover .tab-btn.tab-progress::after {
+  animation-play-state: paused;
+}
+
+/* ─── Tab Panel ─── */
+.tab-panel {
+  display: none;
+  opacity: 0;
+}
+
+.tab-panel[data-active="true"] {
+  display: block;
+  animation: tab-fade-in var(--duration-base) var(--ease-default) forwards;
+}
+
+@keyframes tab-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Tab Variants ─── */
+
+/* Pill Tabs (alternative style) */
+.tab-list-pills {
+  border-bottom: none;
+  gap: var(--space-3xs);
+  background: var(--color-surface);
+  padding: var(--space-3xs);
+  border-radius: var(--radius-m);
+  width: fit-content;
+}
+
+.tab-list-pills .tab-btn {
+  border-radius: var(--radius-s);
+  padding: var(--space-3xs) var(--space-xs);
+}
+
+.tab-list-pills .tab-btn::after {
+  display: none;
+}
+
+.tab-list-pills .tab-btn[aria-selected="true"] {
+  background: var(--color-coral-bg);
+  color: var(--color-coral-sunset);
+}

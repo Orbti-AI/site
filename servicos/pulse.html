@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBTI Pulse — Agentes para experiência do cliente</title>
+  <meta name="description" content="Agentes de IA na linha de frente da relação com o cliente. Não chatbots com respostas pré-programadas — agentes que entendem contexto, histórico, sentimento e urgência.">
+  <meta name="theme-color" content="#1E0505">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ORBTI Pulse — Agentes para experiência do cliente">
+  <meta property="og:description" content="O pulso de cada interação. Agentes AI-native para experiência do cliente em escala.">
+  <meta property="og:image" content="../assets/imagens/social/01-astronaut-hand-reaching.png">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="../design-system/main.css?v=2">
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="../css/product-page.css">
+</head>
+<body>
+
+  <!-- Skip to Content (a11y) -->
+  <a href="#main-content" class="skip-to-content">Pular para conteúdo</a>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Menu principal">
+    <a href="../index.html" class="nav-logo" aria-label="ORBTI - Página inicial">
+      <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+    </a>
+
+    <div class="nav-links desktop-only">
+      <!-- Serviços dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Serviços
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="core.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-core.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Core</span>
+              <span class="nav-dropdown-desc">Agentes para operações</span>
+            </div>
+          </a>
+          <a href="pulse.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-pulse.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Pulse</span>
+              <span class="nav-dropdown-desc">Agentes para experiência do cliente</span>
+            </div>
+          </a>
+          <a href="horizon.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-horizon.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Horizon</span>
+              <span class="nav-dropdown-desc">Agentes para inteligência estratégica</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Produtos dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Produtos
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../produtos/crm.html" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">ORBTI CRM</span>
+              <span class="nav-dropdown-desc">CRM comercial minimalista</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Academy dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Academy
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Estratégico</span>
+              <span class="nav-dropdown-desc">Claude para líderes</span>
+            </div>
+          </a>
+          <a href="../academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Operacional</span>
+              <span class="nav-dropdown-desc">Claude para times</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-primary btn-m desktop-only">Falar com a ORBTI</a>
+      <button class="nav-hamburger mobile-only" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="nav-hamburger-inner">
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="nav-mobile-menu" id="mobile-menu" data-open="false">
+      <a href="core.html" class="nav-link">Serviços</a>
+      <a href="../produtos/crm.html" class="nav-link">Produtos</a>
+      <a href="../academy/" class="nav-link">Academy</a>
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+      <a href="#cta" class="btn btn-primary btn-l">Falar com a ORBTI</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════════
+         S1: PRODUCT HERO
+         ═══════════════════════════════════════════════ -->
+    <section class="product-hero" id="hero">
+      <div class="section-inner">
+        <div class="product-hero-content">
+          <div class="product-hero-text">
+            <!-- Badge -->
+            <div class="pill pill-filled" data-animate="fade-up">ORBTI PULSE</div>
+
+            <!-- Icon -->
+            <img src="../assets/icones/icon-orbti-pulse.svg" alt="ORBTI Pulse" width="96" height="96" class="product-hero-icon" data-animate="fade-up">
+
+            <!-- Headline -->
+            <h1 class="display-xl" data-animate="fade-up">
+              O pulso de cada<br>
+              <span class="text-accent">interação.</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="body-xl" data-animate="fade-up" data-delay="0.2">
+              Agentes de IA na linha de frente da relação com o cliente. Não chatbots com respostas pré-programadas —
+              agentes que entendem contexto, histórico, sentimento e urgência.
+              Cada cliente sente que tem atendimento dedicado. Em escala.
+            </p>
+
+            <!-- CTAs -->
+            <div class="hero-actions" data-animate="fade-up" data-delay="0.4">
+              <a href="#cta" class="btn btn-primary btn-l">Agendar demonstração do Pulse <span class="btn-arrow">&rarr;</span></a>
+              <a href="#usecases" class="btn btn-secondary btn-l">Ver casos de uso</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S2: O PARADOXO DA ESCALA
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark problem-section" id="problema">
+      <div class="section-inner section-narrow text-center">
+        <span class="section-label" data-animate="fade-up">O PARADOXO DA ESCALA</span>
+
+        <h2 class="display-l" data-animate="fade-up">
+          Quanto mais clientes, pior o atendimento.<br>
+          Até agora.
+        </h2>
+
+        <div data-animate="fade-up" data-delay="0.2" style="margin-top: var(--space-m);">
+          <p class="lead mx-auto">
+            Experiência do cliente em escala é um paradoxo. Chatbots tradicionais frustram.
+            Times de suporte não escalam. O cliente sente que é um número, não uma pessoa.
+            E empresas perdem receita por experiências medíocres.
+          </p>
+          <p class="lead mx-auto" style="margin-top: var(--space-s);">
+            O Pulse não substitui seu time de CX — amplifica. É a diferença entre ter 5 pessoas
+            de suporte e ter 5 pessoas com 50 agentes trabalhando junto. O humano faz o que humano
+            faz melhor. O agente faz o resto.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S3: COMO FUNCIONA
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="como-funciona">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">COMO FUNCIONA</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Agentes que entendem pessoas. Não scripts.
+          </h2>
+        </div>
+
+        <div class="how-grid" data-stagger="0.15">
+          <!-- Block 1 — Contexto Completo -->
+          <div class="how-block" data-step="01" data-animate="fade-up">
+            <h3>Perfil completo de cada cliente</h3>
+            <p>
+              O agente acessa plano, histórico, uso do produto, tickets anteriores
+              e pagamentos. Antes de responder, ele já sabe quem é o cliente
+              e o que importa para ele.
+            </p>
+          </div>
+
+          <!-- Block 2 — Inteligência na Interação -->
+          <div class="how-block" data-step="02" data-animate="fade-up">
+            <h3>Resolve, escala ou antecipa</h3>
+            <p>
+              O agente resolve o que pode, escala o que deve e antecipa
+              o que ninguém pediu ainda. Critérios configuráveis.
+              Tom de voz alinhado com a sua marca.
+            </p>
+          </div>
+
+          <!-- Block 3 — Aprendizado Contínuo -->
+          <div class="how-block" data-step="03" data-animate="fade-up">
+            <h3>Fica melhor com cada interação</h3>
+            <p>
+              Aprende com resoluções humanas. Identifica padrões.
+              Sugere melhorias de processo. O Pulse de hoje é pior
+              que o Pulse de amanhã.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S4: FUNCIONALIDADES
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="funcionalidades">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">FUNCIONALIDADES</span>
+          <h2 class="display-l" data-animate="fade-up">
+            CX completo. Do primeiro contato ao sucesso do cliente.
+          </h2>
+        </div>
+
+        <div class="features-tabs" data-animate="fade-up">
+          <!-- Tab Navigation -->
+          <div class="features-tab-nav" role="tablist">
+            <button class="features-tab-btn active" role="tab" aria-selected="true" aria-controls="tab-panel-1" id="tab-1">Agentes de CX</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-2" id="tab-2">Visão Completa</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-3" id="tab-3">Canais</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-4" id="tab-4">Health Score</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-5" id="tab-5">Feedback</button>
+            <button class="features-tab-btn" role="tab" aria-selected="false" aria-controls="tab-panel-6" id="tab-6">Roteiros</button>
+          </div>
+
+          <!-- Tab Panels -->
+          <div class="features-tab-panel active" role="tabpanel" id="tab-panel-1" aria-labelledby="tab-1">
+            <h3>Motor de Agentes de CX</h3>
+            <p>
+              Linguagem natural com nuance. Perfil completo do cliente.
+              Suporte multilíngue nativo. Tom de voz personalizável.
+            </p>
+            <ul>
+              <li>Compreensão de contexto e sentimento</li>
+              <li>Acesso ao perfil 360 do cliente</li>
+              <li>Tom de voz alinhado à marca</li>
+              <li>Suporte multilíngue nativo</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-2" aria-labelledby="tab-2" hidden>
+            <h3>Visão Completa do Cliente</h3>
+            <p>
+              Consolidação de dados de múltiplas fontes em perfil único.
+              Indicador de saúde do cliente em tempo real. Timeline visual da jornada.
+            </p>
+            <ul>
+              <li>Histórico completo em todos os canais</li>
+              <li>Indicador de saúde em tempo real</li>
+              <li>Segmentação automática</li>
+              <li>Enriquecimento com dados de uso</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-3" aria-labelledby="tab-3" hidden>
+            <h3>Em Todos os Canais</h3>
+            <p>
+              Chat, email, WhatsApp, SMS, redes sociais, telefone.
+              Contexto preservado entre canais automaticamente.
+            </p>
+            <ul>
+              <li>Suporte nativo a 6+ canais</li>
+              <li>Contexto preservado entre canais</li>
+              <li>Roteamento inteligente</li>
+              <li>Fila unificada para humanos</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-4" aria-labelledby="tab-4" hidden>
+            <h3>Indicador de Saúde e Alertas</h3>
+            <p>
+              Indicador calculado em tempo real.
+              Previsão de churn. Roteiros automáticos por gatilho.
+            </p>
+            <ul>
+              <li>Variáveis configuráveis (uso, tickets, NPS)</li>
+              <li>Alertas automáticos por mudança do indicador</li>
+              <li>Previsão de churn por padrões</li>
+              <li>Painel por gestor de sucesso, segmento e plano</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-5" aria-labelledby="tab-5" hidden>
+            <h3>Gestão de Feedback e Insights</h3>
+            <p>
+              Coleta, classifica e roteia feedback automaticamente.
+              Detecta padrões e tendências emergentes.
+            </p>
+            <ul>
+              <li>Classificação automática por tema e sentimento</li>
+              <li>Detecção de tendências emergentes</li>
+              <li>Priorização por impacto real</li>
+              <li>Integração com Linear, Jira, Productboard</li>
+            </ul>
+          </div>
+
+          <div class="features-tab-panel" role="tabpanel" id="tab-panel-6" aria-labelledby="tab-6" hidden>
+            <h3>Roteiros Automáticos de Ação</h3>
+            <p>
+              Biblioteca configurável: onboarding, reengajamento, upsell.
+              Gatilhos automáticos. Testes para descobrir o que funciona melhor.
+            </p>
+            <ul>
+              <li>Roteiros multi-step com lógica condicional</li>
+              <li>Gatilhos por evento, indicador de saúde ou tempo</li>
+              <li>Combinação agente + humano no mesmo fluxo</li>
+              <li>Testes de efetividade</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S5: CASOS DE USO
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="usecases">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">CASOS DE USO</span>
+          <h2 class="display-l" data-animate="fade-up">
+            De suporte inteligente a sucesso proativo.
+          </h2>
+        </div>
+
+        <div class="usecase-grid" data-stagger="0.1">
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Suporte Inteligente</h4>
+            <p>Resolve tickets com contexto completo do cliente. Escala quando necessário, com todo o contexto.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Sucesso do Cliente</h4>
+            <p>Monitora health score, antecipa churn, sugere ações proativas antes que o cliente reclame.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Onboarding de Clientes</h4>
+            <p>Guia novos clientes pela adoção do produto de forma personalizada. Cada cliente tem sua jornada.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Feedback Loop</h4>
+            <p>Coleta, classifica e roteia feedback para os times certos. Fecha o ciclo entre cliente e produto.</p>
+          </div>
+
+          <div class="usecase-card" data-animate="fade-up">
+            <h4>Experiência em Múltiplos Canais</h4>
+            <p>Mantém contexto entre email, chat, telefone e redes sociais. Uma conversa, não tickets isolados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S6: MÉTRICAS DE IMPACTO
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="metricas">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">IMPACTO</span>
+          <h2 class="display-l" data-animate="fade-up">Números que importam.</h2>
+        </div>
+
+        <div class="metrics-grid" data-stagger="0.1">
+          <div class="metric-card" data-animate="fade-up">
+            <span class="metric-value">50-70%</span>
+            <span class="metric-label">Redução de custo por ticket</span>
+            <span class="metric-context">Comparado com atendimento 100% humano</span>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <span class="metric-value">40-60%</span>
+            <span class="metric-label">Tickets resolvidos sem humano</span>
+            <span class="metric-context">No primeiro contato</span>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <span class="metric-value">+10-20 pts</span>
+            <span class="metric-label">Melhoria em CSAT</span>
+            <span class="metric-context">Medido em clientes ativos</span>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <span class="metric-value">20-30%</span>
+            <span class="metric-label">Redução de churn</span>
+            <span class="metric-context">Atribuída a CS proativo com Pulse</span>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <span class="metric-value">4-8x</span>
+            <span class="metric-label">ROI no primeiro ano</span>
+            <span class="metric-context">Retorno sobre o investimento total</span>
+          </div>
+
+          <div class="metric-card" data-animate="fade-up">
+            <span class="metric-value">2-4 meses</span>
+            <span class="metric-label">Payback médio</span>
+            <span class="metric-context">Tempo para recuperar o investimento</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S7: PRICING
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="pricing">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">INVESTIMENTO</span>
+          <h2 class="display-l" data-animate="fade-up">Pague pelo impacto na experiência.</h2>
+        </div>
+
+        <div class="pricing-grid" data-stagger="0.15">
+          <!-- Starter -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Starter</h3>
+            <div class="pricing-price">A partir de R$ 5.000<span>/mês</span></div>
+            <p class="pricing-desc">1 canal, até 2.000 interações/mês</p>
+          </div>
+
+          <!-- Growth (Featured) -->
+          <div class="pricing-card featured" data-animate="fade-up">
+            <h3>Growth</h3>
+            <div class="pricing-price">A partir de R$ 10.000<span>/mês</span></div>
+            <p class="pricing-desc">3 canais, health score, até 10.000 interações/mês</p>
+          </div>
+
+          <!-- Scale -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Scale</h3>
+            <div class="pricing-price">A partir de R$ 25.000<span>/mês</span></div>
+            <p class="pricing-desc">Múltiplos canais, roteiros automáticos, analytics, até 50.000 interações/mês</p>
+          </div>
+
+          <!-- Enterprise -->
+          <div class="pricing-card" data-animate="fade-up">
+            <h3>Enterprise</h3>
+            <div class="pricing-price">Sob consulta</div>
+            <p class="pricing-desc">Tudo ilimitado, SLA dedicado, customizações</p>
+          </div>
+        </div>
+
+        <div class="text-center" data-animate="fade-up" style="margin-top: var(--space-l);">
+          <p class="body-s text-muted">
+            5.000 tickets/mês: Custo humano ~R$ 65.000 &rarr; Com Pulse ~R$ 12.500 (economia de ~80%)<br>
+            20.000 tickets/mês: Custo humano ~R$ 240.000 &rarr; Com Pulse ~R$ 32.500 (economia de ~86%)
+          </p>
+          <a href="#cta" class="btn btn-primary btn-m" style="margin-top: var(--space-m);">Falar sobre pricing <span class="btn-arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S8: CTA FINAL
+         ═══════════════════════════════════════════════ -->
+    <section class="section cta-product" id="cta">
+      <div class="section-inner text-center">
+        <h2 class="display-l" data-animate="fade-up">Seus clientes merecem mais do que um chatbot.</h2>
+        <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15" style="margin-top: var(--space-m);">
+          Vamos entender sua operação de CX juntos. 30 minutos.
+          Sem compromisso. Sem chatbot genérico na call.
+        </p>
+        <div class="flex justify-center" data-animate="fade-up" data-delay="0.3" style="margin-top: var(--space-l);">
+          <a href="#" class="btn btn-primary btn-l">Agendar demonstração do Pulse <span class="btn-arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S9: CROSS NAVIGATION
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark cross-nav" id="cross-nav">
+      <div class="section-inner text-center">
+        <p class="section-label" data-animate="fade-up">CONHEÇA TAMBÉM</p>
+        <div class="cross-nav-links" data-stagger="0.1">
+          <a href="core.html" class="cross-nav-link" data-animate="fade-up">
+            <img src="../assets/icones/icon-orbti-core.svg" alt="" width="40" height="40">
+            <span class="cross-nav-title">ORBTI Core</span>
+            <span class="cross-nav-desc">Agentes para operações</span>
+          </a>
+          <a href="horizon.html" class="cross-nav-link" data-animate="fade-up">
+            <img src="../assets/icones/icon-orbti-horizon.svg" alt="" width="40" height="40">
+            <span class="cross-nav-title">ORBTI Horizon</span>
+            <span class="cross-nav-desc">Agentes para inteligência estratégica</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+        <p>Feito com agentes, para quem acredita em agentes.</p>
+      </div>
+
+      <!-- Serviços -->
+      <div class="footer-col">
+        <h5>Serviços</h5>
+        <a href="core.html">ORBTI Core</a>
+        <a href="pulse.html">ORBTI Pulse</a>
+        <a href="horizon.html">ORBTI Horizon</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <!-- Produtos -->
+      <div class="footer-col">
+        <h5>Produtos</h5>
+        <a href="../produtos/crm.html">ORBTI CRM</a>
+      </div>
+
+      <!-- Academy -->
+      <div class="footer-col">
+        <h5>Academy</h5>
+        <a href="../academy/">Academy Estratégico</a>
+        <a href="../academy/">Academy Operacional</a>
+      </div>
+
+      <!-- Empresa -->
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <a href="#">Sobre nós</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Contato</a>
+      </div>
+
+      <!-- Recursos -->
+      <div class="footer-col">
+        <h5>Recursos</h5>
+        <a href="#">Blog</a>
+        <a href="#">Documentação</a>
+        <a href="#">orbti-framework</a>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 ORBTI. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <span>&middot;</span>
+          <a href="#">Termos</a>
+          <span>&middot;</span>
+          <a href="#">LGPD</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="../design-system/animations/orbti-animations.js"></script>
+  <script src="../js/product-page.js"></script>
+</body>
+</html>

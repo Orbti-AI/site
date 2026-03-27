@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBTI CRM — CRM comercial minimalista</title>
+  <meta name="description" content="CRM comercial minimalista. Multi-empresa, multi-usuário, WhatsApp integrado, agendas inteligentes e pronto para agentes de IA.">
+  <meta name="theme-color" content="#1E0505">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ORBTI CRM — CRM comercial minimalista">
+  <meta property="og:description" content="CRM para quem precisa vender. Não para quem gosta de configurar software.">
+  <meta property="og:image" content="../assets/imagens/social/01-astronaut-hand-reaching.png">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="../design-system/main.css?v=2">
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="../css/product-page.css">
+</head>
+<body>
+
+  <!-- Skip to Content (a11y) -->
+  <a href="#main-content" class="skip-to-content">Pular para conteúdo</a>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Menu principal">
+    <a href="../index.html" class="nav-logo" aria-label="ORBTI - Página inicial">
+      <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+    </a>
+
+    <div class="nav-links desktop-only">
+      <!-- Serviços dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Serviços
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../servicos/core.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-core.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Core</span>
+              <span class="nav-dropdown-desc">Agentes para operações</span>
+            </div>
+          </a>
+          <a href="../servicos/pulse.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-pulse.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Pulse</span>
+              <span class="nav-dropdown-desc">Agentes para experiência do cliente</span>
+            </div>
+          </a>
+          <a href="../servicos/horizon.html" class="nav-dropdown-item" role="menuitem">
+            <img src="../assets/icones/icon-orbti-horizon.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Horizon</span>
+              <span class="nav-dropdown-desc">Agentes para inteligência estratégica</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Produtos dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Produtos
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="crm.html" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">ORBTI CRM</span>
+              <span class="nav-dropdown-desc">CRM comercial minimalista</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Academy dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Academy
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="../academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Estratégico</span>
+              <span class="nav-dropdown-desc">Claude para líderes</span>
+            </div>
+          </a>
+          <a href="../academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Operacional</span>
+              <span class="nav-dropdown-desc">Claude para times</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-primary btn-m desktop-only">Entrar na lista de espera</a>
+      <button class="nav-hamburger mobile-only" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="nav-hamburger-inner">
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="nav-mobile-menu" id="mobile-menu" data-open="false">
+      <a href="../servicos/core.html" class="nav-link">Serviços</a>
+      <a href="crm.html" class="nav-link">Produtos</a>
+      <a href="../academy/" class="nav-link">Academy</a>
+      <a href="../index.html#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+      <a href="#cta" class="btn btn-primary btn-l">Entrar na lista de espera</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════════
+         S1: PRODUCT HERO
+         ═══════════════════════════════════════════════ -->
+    <section class="product-hero" id="hero">
+      <div class="section-inner">
+        <div class="product-hero-content">
+          <div class="product-hero-text">
+            <!-- Badges -->
+            <div class="hero-badges" data-animate="fade-up">
+              <span class="pill pill-filled">PRODUTO</span>
+              <span class="pill pill-filled">EM BREVE</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="display-xl" data-animate="fade-up">
+              CRM para quem precisa vender.<br>
+              <span class="text-accent">Não para quem gosta de configurar software.</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="body-xl" data-animate="fade-up" data-delay="0.2">
+              Multi-empresa. Multi-usuário. WhatsApp integrado.
+              Agendas inteligentes. API aberta. Pronto para agentes de IA.
+            </p>
+
+            <!-- CTAs -->
+            <div class="hero-actions" data-animate="fade-up" data-delay="0.4">
+              <a href="#cta" class="btn btn-primary btn-l">Entrar na lista de espera <span class="btn-arrow">&rarr;</span></a>
+              <a href="#funcionalidades" class="btn btn-secondary btn-l">Ver funcionalidades</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S2: O PROBLEMA
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark problem-section" id="problema">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">O PROBLEMA</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Seu time comercial ainda trabalha assim?
+          </h2>
+        </div>
+
+        <div class="problem-grid" data-stagger="0.15">
+          <div class="problem-card" data-animate="fade-up">
+            <h3>Ferramentas fragmentadas</h3>
+            <p>Contato no WhatsApp, agenda no Google, acompanhamento na planilha, lembrete na cabeça.</p>
+          </div>
+
+          <div class="problem-card" data-animate="fade-up">
+            <h3>CRM complexo demais</h3>
+            <p>Ferramentas que exigem semanas de setup e treinamento. O vendedor abandona em duas semanas.</p>
+          </div>
+
+          <div class="problem-card" data-animate="fade-up">
+            <h3>Follow-up manual</h3>
+            <p>Lembretes, confirmações e follow-ups dependem de ação humana. O resultado: no-show e leads perdidos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S3: A SOLUÇÃO
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="solucao">
+      <div class="section-inner section-narrow text-center">
+        <span class="section-label" data-animate="fade-up">A PROPOSTA</span>
+
+        <h2 class="display-l" data-animate="fade-up">
+          Um CRM que faz sentido para o dia a dia.
+        </h2>
+
+        <div data-animate="fade-up" data-delay="0.2" style="margin-top: var(--space-m);">
+          <p class="lead mx-auto">
+            O ORBTI CRM centraliza contatos, pipeline, agendamentos e comunicação
+            em uma interface minimalista. Sem módulos que você nunca vai usar.
+            Sem configurações que precisam de manual.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S4: FUNCIONALIDADES
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="funcionalidades">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">FUNCIONALIDADES</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Tudo que seu time comercial precisa. Nada que não precisa.
+          </h2>
+        </div>
+
+        <div class="features-grid" data-stagger="0.1">
+          <!-- Feature 1 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Veja suas vendas acontecendo</h3>
+            <p>Painel visual de vendas com etapas customizáveis por empresa. Valores, probabilidade e previsão de receita em tempo real.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Cada vendedor, cada sala, cada agenda</h3>
+            <p>Múltiplas agendas por atendente. Slots configuráveis, bloqueio de horários, link de agendamento externo. Serve para clínica, imobiliária ou time comercial.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>O canal que seus clientes já usam</h3>
+            <p>Conecte a API oficial da Meta. Confirmações, lembretes e follow-ups automáticos. Inbox de conversas dentro do CRM.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Nunca mais esqueça de ligar</h3>
+            <p>Agende ligações, reuniões e tarefas vinculadas a contatos e deals. Lembretes automáticos por push, email ou WhatsApp.</p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Uma plataforma, múltiplas operações</h3>
+            <p>Cada empresa com seus dados isolados, pipeline próprio, equipe e integrações. Perfeito para franquias, holdings ou agências.</p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="feature-block" data-animate="fade-up">
+            <h3>Agentes de IA que trabalham como vendedores</h3>
+            <p>Agentes de IA que operam dentro do CRM como se fossem membros do seu time: qualificam leads automaticamente, fazem follow-ups sem esquecer e agendam compromissos. Conecta com os sistemas que você já usa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S5: PARA QUEM
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="para-quem">
+      <div class="section-inner text-center">
+        <div class="section-header">
+          <span class="section-label" data-animate="fade-up">PARA QUEM</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Simples o suficiente para qualquer equipe.<br>
+            Poderoso o suficiente para escalar.
+          </h2>
+        </div>
+
+        <div class="audience-pills" data-animate="fade-up" data-delay="0.2" style="margin-top: var(--space-l);">
+          <span class="pill pill-filled">Clínicas</span>
+          <span class="pill pill-filled">Consultorias</span>
+          <span class="pill pill-filled">Imobiliárias</span>
+          <span class="pill pill-filled">Consórcios</span>
+          <span class="pill pill-filled">Seguradoras</span>
+          <span class="pill pill-filled">Advocacia</span>
+          <span class="pill pill-filled">Contabilidade</span>
+          <span class="pill pill-filled">Times Comerciais PME</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S6: CTA FINAL
+         ═══════════════════════════════════════════════ -->
+    <section class="section cta-product" id="cta">
+      <div class="section-inner text-center">
+        <h2 class="display-l" data-animate="fade-up">Quer ser um dos primeiros?</h2>
+        <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15" style="margin-top: var(--space-m);">
+          O ORBTI CRM está em produção. Entre na lista de espera
+          e seja avisado assim que abrirmos o acesso.
+        </p>
+        <div class="flex justify-center gap-m" data-animate="fade-up" data-delay="0.3" style="margin-top: var(--space-l);">
+          <a href="#" class="btn btn-primary btn-l">Entrar na lista de espera <span class="btn-arrow">&rarr;</span></a>
+          <a href="https://wa.me/5500000000000" class="btn btn-secondary btn-l" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <img src="../assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+        <p>Feito com agentes, para quem acredita em agentes.</p>
+      </div>
+
+      <!-- Serviços -->
+      <div class="footer-col">
+        <h5>Serviços</h5>
+        <a href="../servicos/core.html">ORBTI Core</a>
+        <a href="../servicos/pulse.html">ORBTI Pulse</a>
+        <a href="../servicos/horizon.html">ORBTI Horizon</a>
+      </div>
+
+      <!-- Produtos -->
+      <div class="footer-col">
+        <h5>Produtos</h5>
+        <a href="crm.html">ORBTI CRM</a>
+      </div>
+
+      <!-- Academy -->
+      <div class="footer-col">
+        <h5>Academy</h5>
+        <a href="../academy/">Academy Estratégico</a>
+        <a href="../academy/">Academy Operacional</a>
+      </div>
+
+      <!-- Empresa -->
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <a href="#">Sobre nós</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Contato</a>
+      </div>
+
+      <!-- Recursos -->
+      <div class="footer-col">
+        <h5>Recursos</h5>
+        <a href="#">Blog</a>
+        <a href="#">Documentação</a>
+        <a href="#">orbti-framework</a>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 ORBTI. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <span>&middot;</span>
+          <a href="#">Termos</a>
+          <span>&middot;</span>
+          <a href="#">LGPD</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="../design-system/animations/orbti-animations.js"></script>
+  <script src="../js/product-page.js"></script>
+</body>
+</html>

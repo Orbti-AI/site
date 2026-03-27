@@ -1,0 +1,208 @@
+/* ═══════════════════════════════════════════════════════════════
+   ORBTI Design System — Typography Classes
+
+   Semantic classes for all typographic contexts.
+   Uses fluid tokens from tokens/typography.css
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Display / Headlines ─── */
+.display-xxl {
+  font-family: var(--font-sans);
+  font-size: var(--text-display-xxl);
+  font-weight: var(--weight-black);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  color: var(--color-text);
+}
+
+.display-xl {
+  font-family: var(--font-sans);
+  font-size: var(--text-display-xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  color: var(--color-text);
+}
+
+.display-l {
+  font-family: var(--font-sans);
+  font-size: var(--text-display-l);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-text);
+}
+
+.display-m {
+  font-family: var(--font-sans);
+  font-size: var(--text-display-m);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-text);
+}
+
+.display-s {
+  font-family: var(--font-sans);
+  font-size: var(--text-display-s);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-text);
+}
+
+/* ─── Body ─── */
+.body-xl {
+  font-size: var(--text-body-xl);
+  line-height: var(--leading-body);
+  color: var(--color-text-secondary);
+}
+
+.body-l {
+  font-size: var(--text-body-l);
+  line-height: var(--leading-body);
+  color: var(--color-text-secondary);
+}
+
+.body-m {
+  font-size: var(--text-body-m);
+  line-height: var(--leading-body);
+}
+
+.body-s {
+  font-size: var(--text-body-s);
+  line-height: var(--leading-body);
+  color: var(--color-text-muted);
+}
+
+.body-xs {
+  font-size: var(--text-body-xs);
+  line-height: var(--leading-body);
+  color: var(--color-text-faint);
+}
+
+/* ─── Lead / Hero Subtexts ─── */
+.lead {
+  font-size: var(--text-body-xl);
+  font-weight: var(--weight-light);
+  line-height: var(--leading-body);
+  color: var(--color-text-secondary);
+  max-width: var(--container-narrow);
+}
+
+/* ─── Section Label (JetBrains Mono) ─── */
+.section-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-label-s);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-2xs);
+  margin-bottom: var(--space-m);
+  display: inline-block;
+}
+
+/* ─── Labels ─── */
+.label-l {
+  font-family: var(--font-mono);
+  font-size: var(--text-label-l);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.label-m {
+  font-family: var(--font-mono);
+  font-size: var(--text-label-m);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.label-s {
+  font-family: var(--font-mono);
+  font-size: var(--text-label-s);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* ─── Code / Mono ─── */
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  line-height: var(--leading-mono);
+  letter-spacing: var(--tracking-mono);
+}
+
+code,
+pre {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  letter-spacing: var(--tracking-mono);
+}
+
+code {
+  padding: 0.15em 0.4em;
+  background: var(--color-coral-bg);
+  border-radius: var(--radius-xs);
+  color: var(--color-coral-light);
+}
+
+pre {
+  padding: var(--space-s);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-m);
+  overflow-x: auto;
+  line-height: var(--leading-mono);
+}
+
+pre code {
+  padding: 0;
+  background: none;
+  color: inherit;
+}
+
+/* ─── Emphasis & Strong ─── */
+strong, b {
+  font-weight: var(--weight-semibold);
+}
+
+em, i {
+  font-style: italic;
+}
+
+/* ─── Text Color Modifiers ─── */
+.text-accent { color: var(--color-accent); }
+.text-muted  { color: var(--color-text-muted); }
+.text-faint  { color: var(--color-text-faint); }
+.text-coral  { color: var(--color-coral-sunset); }
+
+/* ─── Heading Elements (semantic defaults) ─── */
+h1 { font-size: var(--text-display-xl);  font-weight: var(--weight-black);    line-height: var(--leading-display); letter-spacing: var(--tracking-display); }
+h2 { font-size: var(--text-display-l);   font-weight: var(--weight-bold);     line-height: var(--leading-heading); letter-spacing: var(--tracking-heading); }
+h3 { font-size: var(--text-display-m);   font-weight: var(--weight-semibold); line-height: var(--leading-heading); letter-spacing: var(--tracking-heading); }
+h4 { font-size: var(--text-display-s);   font-weight: var(--weight-bold);     line-height: var(--leading-tight);   letter-spacing: var(--tracking-heading); }
+h5 { font-size: var(--text-body-l);      font-weight: var(--weight-semibold); line-height: var(--leading-tight);   }
+h6 { font-size: var(--text-body-m);      font-weight: var(--weight-semibold); line-height: var(--leading-tight);   }
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text);
+  text-wrap: balance;
+}
+
+/* ─── Paragraph defaults ─── */
+p {
+  max-width: 65ch;
+  text-wrap: pretty;
+}
+
+p + p {
+  margin-top: var(--space-s);
+}

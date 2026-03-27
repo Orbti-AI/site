@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBTI — Agentes de IA que redefinem operações</title>
+  <meta name="description" content="Agentes de IA que redefinem operações, transformam a experiência do cliente e entregam inteligência estratégica. AI-native, não AI-enabled.">
+  <meta name="theme-color" content="#1E0505">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ORBTI — Agentes de IA AI-Native">
+  <meta property="og:description" content="Não melhoramos processos com IA. Repensamos eles do zero.">
+  <meta property="og:image" content="assets/imagens/social/01-astronaut-hand-reaching.png">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="design-system/main.css?v=5">
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="css/landing.css?v=15">
+</head>
+<body>
+
+  <!-- Skip to Content (a11y) -->
+  <a href="#main-content" class="skip-to-content">Pular para conteúdo</a>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Menu principal">
+    <a href="/" class="nav-logo" aria-label="ORBTI - Página inicial">
+      <svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg" width="100" height="30" role="img" aria-label="ORBTI">
+        <text x="10" y="48" font-family="Inter, -apple-system, system-ui, sans-serif" font-size="48" font-weight="900" fill="#FDF5F1" letter-spacing="-0.03em">ORBTI</text>
+        <circle cx="192" cy="32" r="3" fill="#E8704B" />
+      </svg>
+    </a>
+
+    <div class="nav-links desktop-only">
+      <!-- Serviços dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Serviços
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="servicos/core.html" class="nav-dropdown-item" role="menuitem">
+            <img src="assets/icones/icon-orbti-core.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Core</span>
+              <span class="nav-dropdown-desc">Agentes para operações</span>
+            </div>
+          </a>
+          <a href="servicos/pulse.html" class="nav-dropdown-item" role="menuitem">
+            <img src="assets/icones/icon-orbti-pulse.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Pulse</span>
+              <span class="nav-dropdown-desc">Agentes para experiência do cliente</span>
+            </div>
+          </a>
+          <a href="servicos/horizon.html" class="nav-dropdown-item" role="menuitem">
+            <img src="assets/icones/icon-orbti-horizon.svg" alt="" width="24" height="24" class="nav-dropdown-icon">
+            <div>
+              <span class="nav-dropdown-title">ORBTI Horizon</span>
+              <span class="nav-dropdown-desc">Agentes para inteligência estratégica</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Produtos dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Produtos
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="produtos/crm.html" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">ORBTI CRM</span>
+              <span class="nav-dropdown-desc">CRM comercial minimalista</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Academy dropdown -->
+      <div class="nav-dropdown">
+        <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Academy
+          <svg class="nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Estratégico</span>
+              <span class="nav-dropdown-desc">Claude para líderes</span>
+            </div>
+          </a>
+          <a href="academy/" class="nav-dropdown-item" role="menuitem">
+            <div>
+              <span class="nav-dropdown-title">Academy Operacional</span>
+              <span class="nav-dropdown-desc">Claude para times</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <a href="#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-primary btn-m desktop-only">Falar com a ORBTI</a>
+      <button class="nav-hamburger mobile-only" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="nav-hamburger-inner">
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+          <span class="nav-hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="nav-mobile-menu" id="mobile-menu" data-open="false">
+      <a href="#servicos" class="nav-link">Serviços</a>
+      <a href="#produtos" class="nav-link">Produtos</a>
+      <a href="#academy" class="nav-link">Academy</a>
+      <a href="#framework" class="nav-link">Framework</a>
+      <a href="#" class="nav-link">Blog</a>
+      <a href="#cta" class="btn btn-primary btn-l">Falar com a ORBTI</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════════
+         S1: HERO — Orbital Space
+         ═══════════════════════════════════════════════ -->
+    <section class="hero-orbit" id="hero">
+      <!-- Infinite Grid: base layer (subtle, always visible) -->
+      <div class="hero-grid hero-grid--base" aria-hidden="true">
+        <svg class="hero-grid-svg" width="100%" height="100%">
+          <defs>
+            <pattern id="grid-base" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(253,245,241,0.06)" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="200%" height="200%" fill="url(#grid-base)" class="hero-grid-rect"/>
+        </svg>
+      </div>
+
+      <!-- Infinite Grid: reveal layer (follows mouse) -->
+      <div class="hero-grid hero-grid--reveal" aria-hidden="true">
+        <svg class="hero-grid-svg" width="100%" height="100%">
+          <defs>
+            <pattern id="grid-reveal" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(232,112,75,0.25)" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="200%" height="200%" fill="url(#grid-reveal)" class="hero-grid-rect"/>
+        </svg>
+      </div>
+
+      <!-- Ambient glow orbs -->
+      <div class="hero-glow-orbs" aria-hidden="true">
+        <div class="hero-glow-orb hero-glow-orb--coral"></div>
+        <div class="hero-glow-orb hero-glow-orb--warm"></div>
+      </div>
+
+      <!-- Content (centered) -->
+      <div class="hero-orbit-content hero-orbit-content--centered">
+        <div class="hero-orbit-text hero-orbit-text--centered">
+          <!-- Badge -->
+          <div class="pill pill-filled" data-animate="fade-up">
+            AI-Native · Agentes em Produção · Framework Proprietário
+          </div>
+
+          <!-- Headline -->
+          <h1 class="hero-headline" data-text-reveal="words">
+            Não melhoramos processos com IA.<br>
+            <span class="text-accent">Repensamos eles do zero.</span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="hero-subtitle" data-text-reveal="lines">
+            Agentes de IA que redefinem operações, transformam
+            a experiência do cliente e entregam inteligência
+            estratégica. AI-native, não AI-enabled.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-actions" data-animate="fade-up" data-delay="0.6">
+            <a href="#cta" class="btn btn-primary btn-m">Agendar demonstração <span class="btn-arrow">→</span></a>
+            <a href="#servicos" class="btn btn-secondary btn-m">Conhecer os produtos</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sparkles Horizon -->
+      <div class="hero-sparkles" aria-hidden="true">
+        <div class="hero-sparkles-glow"></div>
+        <canvas id="sparkles-canvas"></canvas>
+        <div class="hero-sparkles-horizon"></div>
+      </div>
+
+      <!-- Serviços (inside hero — continuous flow) -->
+      <div class="hero-servicos" id="servicos">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">SERVIÇOS</span>
+          <h2 class="display-l" data-animate="fade-up">Três frentes. Profundidade real em cada uma.</h2>
+          <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15">
+            Agentes de IA construídos sob medida para o seu negócio.
+            Cada serviço é um projeto — não um produto de prateleira.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid-3" data-stagger="0.15">
+          <!-- Card: ORBTI Core -->
+          <div class="card card-accent card-pillar card-spotlight card-feature">
+            <!-- Animated visual: Grid Morphing -->
+            <div class="card-feature-visual">
+              <div class="feature-grid-morph" aria-hidden="true">
+                <div class="feature-grid-block"></div>
+                <div class="feature-grid-block"></div>
+                <div class="feature-grid-block"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-xs mb-xs">
+              <img src="assets/icones/icon-orbti-core.svg" alt="" width="32" height="32" class="pillar-icon">
+              <span class="pill pill-s pill-filled">Serviço</span>
+            </div>
+            <h3 class="card-title">ORBTI Core</h3>
+            <p class="body-s text-muted" style="margin-bottom: var(--space-3xs);">O núcleo que mantém tudo girando</p>
+            <p class="card-body">
+              Agentes para operações e processos internos. Não automatizam tarefas — repensam
+              fluxos inteiros. Execução, monitoramento e adaptação contínua.
+            </p>
+            <div class="card-tags">
+              <span class="pill pill-s">Operações</span>
+              <span class="pill pill-s">Financeiro</span>
+              <span class="pill pill-s">RH</span>
+              <span class="pill pill-s">Logística</span>
+              <span class="pill pill-s">Backoffice</span>
+            </div>
+            <div class="card-footer">
+              <a href="servicos/core.html" class="link-arrow body-s">Conhecer o Core</a>
+            </div>
+          </div>
+
+          <!-- Card: ORBTI Pulse -->
+          <div class="card card-accent card-pillar card-spotlight card-feature">
+            <!-- Animated visual: Pulse Waves -->
+            <div class="card-feature-visual">
+              <div class="feature-pulse-waves" aria-hidden="true">
+                <div class="feature-pulse-ring feature-pulse-ring--1"></div>
+                <div class="feature-pulse-ring feature-pulse-ring--2"></div>
+                <div class="feature-pulse-ring feature-pulse-ring--3"></div>
+                <div class="feature-pulse-dot"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-xs mb-xs">
+              <img src="assets/icones/icon-orbti-pulse.svg" alt="" width="32" height="32" class="pillar-icon">
+              <span class="pill pill-s pill-filled">Serviço</span>
+            </div>
+            <h3 class="card-title">ORBTI Pulse</h3>
+            <p class="body-s text-muted" style="margin-bottom: var(--space-3xs);">O pulso de cada interação</p>
+            <p class="card-body">
+              Agentes para experiência do cliente. Atenção dedicada em escala.
+              Contexto, histórico e sentimento — não árvores de decisão.
+            </p>
+            <div class="card-tags">
+              <span class="pill pill-s">CX</span>
+              <span class="pill pill-s">Suporte</span>
+              <span class="pill pill-s">Customer Success</span>
+              <span class="pill pill-s">Produto</span>
+            </div>
+            <div class="card-footer">
+              <a href="servicos/pulse.html" class="link-arrow body-s">Conhecer o Pulse</a>
+            </div>
+          </div>
+
+          <!-- Card: ORBTI Horizon -->
+          <div class="card card-accent card-pillar card-spotlight card-feature">
+            <!-- Animated visual: Data Streams -->
+            <div class="card-feature-visual">
+              <div class="feature-streams" aria-hidden="true">
+                <div class="feature-stream-line feature-stream-line--1"></div>
+                <div class="feature-stream-line feature-stream-line--2"></div>
+                <div class="feature-stream-line feature-stream-line--3"></div>
+                <div class="feature-stream-line feature-stream-line--4"></div>
+                <div class="feature-stream-dot feature-stream-dot--1"></div>
+                <div class="feature-stream-dot feature-stream-dot--2"></div>
+                <div class="feature-stream-dot feature-stream-dot--3"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-xs mb-xs">
+              <img src="assets/icones/icon-orbti-horizon.svg" alt="" width="32" height="32" class="pillar-icon">
+              <span class="pill pill-s pill-filled">Serviço</span>
+            </div>
+            <h3 class="card-title">ORBTI Horizon</h3>
+            <p class="body-s text-muted" style="margin-bottom: var(--space-3xs);">Enxergue além do óbvio</p>
+            <p class="card-body">
+              Agentes para inteligência estratégica. Respostas, alertas e recomendações
+              acionáveis. Um parceiro que trabalha 24/7 nos bastidores.
+            </p>
+            <div class="card-tags">
+              <span class="pill pill-s">C-level</span>
+              <span class="pill pill-s">Estratégia</span>
+              <span class="pill pill-s">BI</span>
+              <span class="pill pill-s">Growth</span>
+              <span class="pill pill-s">RevOps</span>
+            </div>
+            <div class="card-footer">
+              <a href="servicos/horizon.html" class="link-arrow body-s">Conhecer o Horizon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!-- /hero-servicos -->
+    </section><!-- /hero-orbit -->
+
+    <!-- ═══════════════════════════════════════════════
+         S3.3: AGENTES EM ÓRBITA — Radial visualization
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark orbital-section" id="orbital-agents">
+      <!-- Grid background (same as hero) -->
+      <div class="orbital-grid orbital-grid--base" aria-hidden="true">
+        <svg class="hero-grid-svg" width="100%" height="100%">
+          <defs>
+            <pattern id="orbital-grid-base" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(253,245,241,0.06)" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="200%" height="200%" fill="url(#orbital-grid-base)" class="hero-grid-rect"/>
+        </svg>
+      </div>
+      <div class="orbital-grid orbital-grid--reveal" aria-hidden="true">
+        <svg class="hero-grid-svg" width="100%" height="100%">
+          <defs>
+            <pattern id="orbital-grid-reveal" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(232,112,75,0.25)" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="200%" height="200%" fill="url(#orbital-grid-reveal)" class="hero-grid-rect"/>
+        </svg>
+      </div>
+      <!-- Ambient glow orbs -->
+      <div class="orbital-glow-orbs" aria-hidden="true">
+        <div class="hero-glow-orb hero-glow-orb--coral"></div>
+        <div class="hero-glow-orb hero-glow-orb--warm"></div>
+      </div>
+      <!-- Stars canvas -->
+      <canvas id="orbital-stars-canvas" class="orbital-stars-canvas" aria-hidden="true"></canvas>
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">AGENTES EM AÇÃO</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Cada agente resolve um problema real.<br>
+            Não uma demo.
+          </h2>
+          <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15">
+            Dois exemplos por serviço. Clique nos nós para explorar
+            o que cada agente faz — e como se conecta aos outros.
+          </p>
+        </div>
+
+        <!-- Orbital visualization -->
+        <div class="orbital-area" data-animate="fade-up" data-delay="0.3">
+          <!-- Guide ring -->
+          <div class="orbital-ring"></div>
+
+          <!-- Center pulsing core -->
+          <div class="orbital-center">
+            <div class="orbital-center-ring orbital-center-ring--1"></div>
+            <div class="orbital-center-ring orbital-center-ring--2"></div>
+            <div class="orbital-center-core">
+              <div class="orbital-center-inner"></div>
+            </div>
+          </div>
+
+          <!-- Nodes injected by JS -->
+          <div class="orbital-nodes"></div>
+
+          <!-- Card popup (positioned by JS) -->
+          <div class="orbital-card-popup"></div>
+        </div>
+      </div>
+
+      <!-- Resultados (merged into orbital section) -->
+      <div class="orbital-resultados" id="resultados">
+        <div class="section-inner">
+          <div class="section-header text-center">
+            <span class="section-label" data-animate="fade-up">RESULTADOS</span>
+            <h2 class="display-l" data-animate="fade-up">Ninguém compra agentes de IA.<br>Compram resultados.</h2>
+          </div>
+
+          <div class="cards-grid cards-grid-4" data-stagger="0.1">
+            <div class="card card-stat">
+              <div class="stat-number" data-counter="80" data-suffix="%">60-80%</div>
+              <div class="stat-label">Redução de tempo</div>
+              <p class="body-xs text-faint" style="margin-top: var(--space-3xs);">Em processos repensados por agentes</p>
+            </div>
+
+            <div class="card card-stat">
+              <div class="stat-number">3-5x</div>
+              <div class="stat-label">ROI no primeiro ano</div>
+              <p class="body-xs text-faint" style="margin-top: var(--space-3xs);">Retorno médio com ORBTI Core</p>
+            </div>
+
+            <div class="card card-stat">
+              <div class="stat-number" data-counter="70" data-suffix="%">50-70%</div>
+              <div class="stat-label">Redução de custo por ticket</div>
+              <p class="body-xs text-faint" style="margin-top: var(--space-3xs);">Com agentes Pulse na linha de frente</p>
+            </div>
+
+            <div class="card card-stat">
+              <div class="stat-number">Minutos</div>
+              <div class="stat-label">Tempo de acesso a insights</div>
+              <p class="body-xs text-faint" style="margin-top: var(--space-3xs);">De dias para minutos com Horizon</p>
+            </div>
+          </div>
+
+          <p class="text-center lead mx-auto" data-animate="fade-up" style="margin-top: var(--space-xl);">
+            Agentes que funcionam em produção. Não em demos.<br>
+            Payback médio de 2-6 meses.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S5: PRODUTOS DIGITAIS
+         ═══════════════════════════════════════════════ -->
+    <!-- ═══════════════════════════════════════════════
+         S4: FRAMEWORK ORBTI (COMO FAZEMOS)
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep framework-section" id="framework">
+      <div class="framework-bg-image" aria-hidden="true">
+        <img src="assets/imagens/backgrounds/11-noturna-estacao.png" alt="" loading="lazy">
+      </div>
+
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">COMO FAZEMOS</span>
+          <h2 class="display-l" data-animate="fade-up">Nosso framework de trabalho.</h2>
+          <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15">
+            Cada projeto segue o método ORBTI — um processo estruturado onde
+            cada etapa garante que o resultado final funcione em produção, não apenas em demos.
+          </p>
+        </div>
+
+        <div class="framework-bar" data-animate="scale-up">
+          <div class="framework-letters">
+            <div class="fw-letter">O</div>
+            <div class="fw-letter">R</div>
+            <div class="fw-letter">B</div>
+            <div class="fw-letter">I</div>
+            <div class="fw-letter">T</div>
+          </div>
+          <div class="framework-body">
+            <div class="framework-definitions">
+              <div class="fw-def">
+                <strong class="text-accent">O</strong>bserve
+                <span class="fw-def-desc">— Mergulhamos no contexto do cliente. Entendemos processos, dados, gargalos e oportunidades antes de propor qualquer solução.</span>
+              </div>
+              <div class="fw-def">
+                <strong class="text-accent">R</strong>efine
+                <span class="fw-def-desc">— Definimos critérios claros de sucesso, priorizamos o que importa e moldamos o plano com o cliente.</span>
+              </div>
+              <div class="fw-def">
+                <strong class="text-accent">B</strong>uild
+                <span class="fw-def-desc">— Construímos os agentes com contexto rico, integrações reais e testes desde o primeiro dia.</span>
+              </div>
+              <div class="fw-def">
+                <strong class="text-accent">I</strong>ntegrate
+                <span class="fw-def-desc">— Reconciliamos plano vs realidade. Ajustamos, conectamos sistemas e garantimos que tudo funciona junto.</span>
+              </div>
+              <div class="fw-def">
+                <strong class="text-accent">T</strong>est
+                <span class="fw-def-desc">— Verificamos contra critérios de aceitação. Nada vai para produção sem validação rigorosa.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="lead mx-auto text-center" data-animate="fade-up" style="margin-top: var(--space-l);">
+          Esse ciclo se repete em cada entrega. Não é cascata, não é improviso —
+          é um processo iterativo que garante agentes que realmente funcionam.
+        </p>
+
+        <div class="text-center" data-animate="fade-up" data-delay="0.2" style="margin-top: var(--space-m);">
+          <span class="pill pill-s pill-filled">Método ORBTI</span>
+          <span class="pill pill-s">Execução Cirúrgica</span>
+          <span class="pill pill-s">Agentes em Produção</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S3.5: FRAMEWORK DE EVOLUÇÃO POR IA
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark evolucao-section" id="evolucao">
+      <!-- Accent Lines Background -->
+      <div class="evolucao-accent-lines" aria-hidden="true">
+        <div class="accent-hline accent-hline--1"></div>
+        <div class="accent-hline accent-hline--2"></div>
+        <div class="accent-hline accent-hline--3"></div>
+        <div class="accent-vline accent-vline--1"></div>
+        <div class="accent-vline accent-vline--2"></div>
+        <div class="accent-vline accent-vline--3"></div>
+      </div>
+
+      <!-- Floating Particles Canvas -->
+      <canvas id="evolucao-particles" class="evolucao-particles-canvas" aria-hidden="true"></canvas>
+
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">FRAMEWORK DE EVOLUÇÃO</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Onde sua empresa está?<br>Onde ela pode chegar?
+          </h2>
+          <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15">
+            Toda empresa passa por estágios de maturidade com IA. Mapeamos em qual nível
+            sua operação está hoje — e construímos o caminho para o próximo. Do operacional
+            manual ao autônomo com agentes.
+          </p>
+        </div>
+
+        <!-- Scroll-driven Timeline -->
+        <div class="evo-timeline" id="evo-timeline">
+          <!-- Progress line -->
+          <div class="evo-line">
+            <div class="evo-line-fill" id="evo-line-fill"></div>
+          </div>
+
+          <!-- Nível 0 — Digital -->
+          <div class="evo-entry">
+            <div class="evo-left">
+              <div class="evo-dot"></div>
+              <h3 class="evo-title">Nível 0</h3>
+              <span class="evo-subtitle">Digital</span>
+            </div>
+            <div class="evo-right">
+              <p class="evo-kicker">A empresa saiu do papel — mas tudo ainda é manual</p>
+              <p class="card-body">
+                Planilhas, sistemas soltos, retrabalho. A operação roda, mas depende de
+                gente fazendo tudo na mão. Aqui é onde a maioria das empresas está.
+              </p>
+              <div class="evo-examples">
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Centralizar operações em plataforma única</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Visibilidade do funil de vendas</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Padronizar propostas e contratos</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Controlar inadimplência e recebíveis</span>
+                </div>
+              </div>
+              <div class="evo-roles">
+                <div class="evo-role">
+                  <span class="evo-role-label">Humano</span>
+                  <span class="evo-role-value">Protagonista total</span>
+                </div>
+                <div class="evo-role">
+                  <span class="evo-role-label">Tech</span>
+                  <span class="evo-role-value">Registro e organização</span>
+                </div>
+              </div>
+              <div class="evo-tech">
+                <span class="pill pill-s">CRM Web</span>
+                <span class="pill pill-s">BD relacional</span>
+                <span class="pill pill-s">RBAC</span>
+                <span class="pill pill-s">WhatsApp básico</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nível 1 — Automático -->
+          <div class="evo-entry">
+            <div class="evo-left">
+              <div class="evo-dot"></div>
+              <h3 class="evo-title">Nível 1</h3>
+              <span class="evo-subtitle">Automático</span>
+            </div>
+            <div class="evo-right">
+              <p class="evo-kicker">A empresa automatizou tarefas — mas não pensa sozinha</p>
+              <p class="card-body">
+                Cobranças disparam sozinhas, dados fluem entre sistemas, relatórios se geram.
+                Mas toda decisão ainda precisa de alguém. A operação é rápida, não inteligente.
+              </p>
+              <div class="evo-examples">
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Automatizar cobranças e follow-ups</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Dados Open Finance em tempo real</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Conciliação automática de recebíveis</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Cobrança preventiva com regras fixas</span>
+                </div>
+              </div>
+              <div class="evo-roles">
+                <div class="evo-role">
+                  <span class="evo-role-label">Humano</span>
+                  <span class="evo-role-value">Supervisor — define regras</span>
+                </div>
+                <div class="evo-role">
+                  <span class="evo-role-label">Tech</span>
+                  <span class="evo-role-value">Executor de regras fixas</span>
+                </div>
+              </div>
+              <div class="evo-tech">
+                <span class="pill pill-s">APIs</span>
+                <span class="pill pill-s">Webhooks</span>
+                <span class="pill pill-s">Eventbus</span>
+                <span class="pill pill-s">Cron jobs</span>
+                <span class="pill pill-s">Retry/backoff</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nível 2 — Inteligente -->
+          <div class="evo-entry">
+            <div class="evo-left">
+              <div class="evo-dot"></div>
+              <h3 class="evo-title">Nível 2</h3>
+              <span class="evo-subtitle">Inteligente</span>
+            </div>
+            <div class="evo-right">
+              <p class="evo-kicker">A empresa tem IA — mas o humano ainda decide tudo</p>
+              <p class="card-body">
+                O sistema analisa, sugere e recomenda. Mas quem aperta o botão ainda é gente.
+                Aqui a IA é copiloto — acelera, mas não pilota.
+              </p>
+              <div class="evo-examples">
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Sugestões automáticas de próximo passo</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Scoring preditivo de leads</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Antecipar inadimplência antes que aconteça</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Produto certo por perfil de cliente</span>
+                </div>
+              </div>
+              <div class="evo-roles">
+                <div class="evo-role">
+                  <span class="evo-role-label">Humano</span>
+                  <span class="evo-role-value">Decisor final</span>
+                </div>
+                <div class="evo-role">
+                  <span class="evo-role-label">IA</span>
+                  <span class="evo-role-value">Conselheira — analisa, prevê, recomenda</span>
+                </div>
+              </div>
+              <div class="evo-tech">
+                <span class="pill pill-s">Feature Store</span>
+                <span class="pill pill-s">ML Models</span>
+                <span class="pill pill-s">LLM</span>
+                <span class="pill pill-s">Recommendation Engine</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nível 3 — Autônomo -->
+          <div class="evo-entry evo-entry--active">
+            <div class="evo-left">
+              <div class="evo-dot evo-dot--active"></div>
+              <h3 class="evo-title">Nível 3</h3>
+              <span class="evo-subtitle">Autônomo</span>
+            </div>
+            <div class="evo-right">
+              <p class="evo-kicker">A empresa opera com agentes — o time só supervisiona</p>
+              <p class="card-body">
+                Agentes tomam decisões, executam e aprendem. O time define os limites e
+                acompanha resultados. A empresa escala sem escalar equipe. É aqui que construímos para você chegar.
+              </p>
+              <div class="evo-examples">
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Escalar sem aumentar equipe</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Agentes 24/7 em toda a jornada</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Decisões autônomas com audit trail completo</span>
+                </div>
+                <div class="evo-example">
+                  <span class="evo-example-icon">→</span>
+                  <span>Override humano para exceções</span>
+                </div>
+              </div>
+              <div class="evo-roles">
+                <div class="evo-role evo-role--accent">
+                  <span class="evo-role-label">Humano</span>
+                  <span class="evo-role-value">Supervisor estratégico</span>
+                </div>
+                <div class="evo-role evo-role--accent">
+                  <span class="evo-role-label">IA</span>
+                  <span class="evo-role-value">Operadora autônoma</span>
+                </div>
+              </div>
+              <div class="evo-tech">
+                <span class="pill pill-s pill-filled">Decision Engine</span>
+                <span class="pill pill-s pill-filled">Claude/Gemini</span>
+                <span class="pill pill-s pill-filled">Guardrails</span>
+                <span class="pill pill-s pill-filled">Feedback Loop</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-center text-muted body-s" style="margin-top: var(--space-l);">
+          Cada nível absorve e expande o anterior. Não se pula etapas — se constrói sobre elas.
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S6: PRINCÍPIOS
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="principios">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">NO QUE ACREDITAMOS</span>
+        </div>
+
+        <div class="cards-grid cards-grid-3" data-stagger="0.1">
+          <div class="card">
+            <h4 class="card-title">Construído do Zero, não Adaptado</h4>
+            <p class="card-body">
+              Não plugamos IA em processos velhos. Desenhamos do zero com agentes como peça central.
+            </p>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Especialização com Profundidade</h4>
+            <p class="card-body">
+              Três pilares, três produtos, três times de especialistas. Não somos generalistas — somos cirúrgicos.
+            </p>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Parceiro, não Fornecedor</h4>
+            <p class="card-body">
+              Caminhamos junto. Entendemos o negócio antes de escrever uma linha de código.
+            </p>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Ousadia com Responsabilidade</h4>
+            <p class="card-body">
+              Pensamos grande, mas entregamos com rigor. Visão sem execução é só slide bonito.
+            </p>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Resultado antes de Tecnologia</h4>
+            <p class="card-body">
+              Ninguém compra agentes de IA. Compram operações mais rápidas, clientes mais felizes e decisões melhores.
+            </p>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Loop Fechado, Sempre</h4>
+            <p class="card-body">
+              Todo agente passa pelo ciclo ORBTI completo. Sem atalhos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         PRODUTOS (CRM)
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="produtos">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <span class="section-label" data-animate="fade-up">PRODUTOS</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Software construído para a era dos agentes.<br>
+            Não para a era das planilhas.
+          </h2>
+          <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15">
+            Produtos com agentes por dentro — mesma filosofia, mesma profundidade.
+            Não software que você configura. Software que pensa.
+          </p>
+        </div>
+
+        <div class="produto-card-wrapper" data-animate="fade-up" data-delay="0.3">
+          <div class="card card-accent produto-card">
+            <div class="flex items-center gap-xs mb-xs flex-wrap">
+              <span class="pill pill-s pill-filled">Produto</span>
+              <span class="pill pill-s pill-accent">Em breve</span>
+            </div>
+            <h3 class="display-m">ORBTI CRM</h3>
+            <p class="body-l text-muted" style="margin-bottom: var(--space-xs);">CRM comercial minimalista. Multi-empresa. Conectado.</p>
+            <p class="card-body" style="max-width: 640px;">
+              Gerencie contatos, acompanhe o ciclo de venda, agende compromissos e dispare comunicações
+              via WhatsApp — tudo em uma interface limpa, pensada para quem precisa vender, não configurar
+              software. Multi-empresa, multi-usuário, conectado ao seu ecossistema e pronto para agentes de IA.
+            </p>
+
+            <div class="produto-features">
+              <div class="produto-feature">
+                <span class="produto-feature-dot"></span>
+                Painel visual de vendas com etapas customizáveis
+              </div>
+              <div class="produto-feature">
+                <span class="produto-feature-dot"></span>
+                Agendas múltiplas por vendedor/atendente
+              </div>
+              <div class="produto-feature">
+                <span class="produto-feature-dot"></span>
+                WhatsApp integrado via API oficial da Meta
+              </div>
+              <div class="produto-feature">
+                <span class="produto-feature-dot"></span>
+                Conectado com sistemas que você já usa e funciona com agentes de IA
+              </div>
+            </div>
+
+            <div class="card-tags">
+              <span class="pill pill-s">PMEs</span>
+              <span class="pill pill-s">Clínicas</span>
+              <span class="pill pill-s">Imobiliárias</span>
+              <span class="pill pill-s">Consultorias</span>
+              <span class="pill pill-s">Times Comerciais</span>
+            </div>
+
+            <div class="card-footer flex gap-xs flex-wrap">
+              <a href="produtos/crm.html" class="btn btn-primary btn-m">Conhecer o CRM <span class="btn-arrow">→</span></a>
+              <a href="#" class="btn btn-secondary btn-m">Entrar na lista de espera</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-center text-muted body-s" data-animate="fade-up" data-delay="0.4" style="margin-top: var(--space-l);">
+          Mais produtos a caminho. Todos conectados ao ecossistema ORBTI.
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S7: ORBTI ACADEMY
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-deep" id="academy">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <div data-animate="fade-up">
+            <span class="pill pill-filled" style="margin-bottom: var(--space-xs);">ESPECIALISTAS EM CLAUDE</span>
+          </div>
+          <span class="section-label" data-animate="fade-up">ORBTI ACADEMY</span>
+          <h2 class="display-l" data-animate="fade-up">
+            Seu time tem acesso à IA.<br>
+            Mas sabe usar de verdade?
+          </h2>
+          <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15">
+            A ORBTI Academy ensina líderes e times a usar Claude como ferramenta de trabalho.
+            Capacitação prática, com casos reais do seu negócio, por quem é especialista em Claude.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid-2" data-stagger="0.15">
+          <!-- Card: Academy Estratégico -->
+          <div class="card card-accent">
+            <h3 class="card-title">Academy Estratégico</h3>
+            <p class="body-s text-accent" style="margin-bottom: var(--space-2xs);">Claude como Parceiro de Liderança</p>
+            <p class="card-body">
+              Para líderes que querem usar IA como parceiro estratégico — análise,
+              decisão, comunicação e planejamento.
+            </p>
+            <div class="card-tags">
+              <span class="pill pill-s">C-level</span>
+              <span class="pill pill-s">Diretores</span>
+              <span class="pill pill-s">VPs</span>
+              <span class="pill pill-s">Fundadores</span>
+            </div>
+            <div class="card-footer">
+              <a href="academy/" class="link-arrow body-s">Conhecer o Estratégico</a>
+            </div>
+          </div>
+
+          <!-- Card: Academy Operacional -->
+          <div class="card card-accent">
+            <h3 class="card-title">Academy Operacional</h3>
+            <p class="body-s text-accent" style="margin-bottom: var(--space-2xs);">Claude como Parceiro Operacional</p>
+            <p class="card-body">
+              Para times que querem usar Claude no dia a dia — documentos, dados,
+              processos e integrações.
+            </p>
+            <div class="card-tags">
+              <span class="pill pill-s">Analistas</span>
+              <span class="pill pill-s">Operações</span>
+              <span class="pill pill-s">Suporte</span>
+              <span class="pill pill-s">Devs</span>
+              <span class="pill pill-s">Backoffice</span>
+            </div>
+            <div class="card-footer">
+              <a href="academy/" class="link-arrow body-s">Conhecer o Operacional</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center" data-animate="fade-up" style="margin-top: var(--space-xl);">
+          <p class="label-m" style="margin-bottom: var(--space-s);">Workshops · Consultoria + Treinamento · Programas Contínuos</p>
+          <p class="body-s text-muted" style="margin-bottom: var(--space-m);">Medimos sucesso por adoção — não por presença.</p>
+          <a href="academy/" class="btn btn-primary btn-l">Conhecer a Academy <span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S8: SOCIAL PROOF / DEPOIMENTO
+         ═══════════════════════════════════════════════ -->
+    <section class="section section-dark" id="depoimento">
+      <div class="section-inner section-narrow text-center">
+        <div class="quote-block" data-animate="fade-up">
+          <span class="quote-mark" aria-hidden="true">"</span>
+          <blockquote class="quote-text">
+            A ORBTI não entregou uma ferramenta. Entregou um agente que entende nosso negócio
+            melhor do que a maioria dos nossos analistas juniors.
+          </blockquote>
+          <cite class="quote-attribution">
+            — Head de Operações, Empresa de Tecnologia
+          </cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         S9: CTA FINAL
+         ═══════════════════════════════════════════════ -->
+    <section class="section cta-final-section" id="cta">
+      <div class="cta-final-bg">
+        <img src="assets/imagens/cta/04-cta-astronaut-sunrise.png"
+             alt="Astronauta no nascer do sol"
+             loading="lazy">
+      </div>
+
+      <div class="section-inner text-center" style="position: relative; z-index: 2;">
+        <h2 class="display-l" data-animate="fade-up">Sua operação foi desenhada para um mundo que não existe mais.</h2>
+        <p class="lead mx-auto" data-animate="fade-up" data-delay="0.15" style="margin-top: var(--space-m); text-align: center;">
+          Vamos ser parceiros antes de falar de tecnologia.<br>
+          Uma conversa de 30 minutos. Sem pitch. Só entendimento.
+        </p>
+        <div class="flex justify-center gap-xs flex-wrap" data-animate="fade-up" data-delay="0.3" style="margin-top: var(--space-l);">
+          <a href="#" class="btn btn-primary btn-l">Agendar demonstração <span class="btn-arrow">→</span></a>
+          <a href="#" class="btn btn-secondary btn-l">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <img src="assets/logos/orbti-wordmark-light.svg" alt="ORBTI" width="100" height="30">
+        <p>Feito com agentes, para quem acredita em agentes.</p>
+      </div>
+
+      <!-- Serviços -->
+      <div class="footer-col">
+        <h5>Serviços</h5>
+        <a href="servicos/core.html">ORBTI Core</a>
+        <a href="servicos/pulse.html">ORBTI Pulse</a>
+        <a href="servicos/horizon.html">ORBTI Horizon</a>
+        <a href="#">Pricing</a>
+      </div>
+
+      <!-- Produtos -->
+      <div class="footer-col">
+        <h5>Produtos</h5>
+        <a href="produtos/crm.html">ORBTI CRM</a>
+      </div>
+
+      <!-- Academy -->
+      <div class="footer-col">
+        <h5>Academy</h5>
+        <a href="academy/">Academy Estratégico</a>
+        <a href="academy/">Academy Operacional</a>
+      </div>
+
+      <!-- Empresa -->
+      <div class="footer-col">
+        <h5>Empresa</h5>
+        <a href="#">Sobre nós</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Contato</a>
+      </div>
+
+      <!-- Recursos -->
+      <div class="footer-col">
+        <h5>Recursos</h5>
+        <a href="#">Blog</a>
+        <a href="#">Documentação</a>
+        <a href="#">orbti-framework</a>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>© 2026 ORBTI. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <span>·</span>
+          <a href="#">Termos</a>
+          <span>·</span>
+          <a href="#">LGPD</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="design-system/animations/orbti-animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/orbital-agents.js"></script>
+</body>
+</html>
